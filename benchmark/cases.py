@@ -10,7 +10,7 @@ CASES = {
         (INITIAL_REQUEST | {"talle": None}, dict(accion="preguntar", campo="talle", menciona=["talle"])),
         ({"talle": 50}, TYPICAL)],
     "Evento fuera del corpus": [(INITIAL_REQUEST | {"evento": "excursión de montaña"},
-        dict(accion="sin evidencia", campo="evento", menciona=["casamiento", "cumpleaños"]))],
+        dict(accion="sin evidencia", campo="estilo", menciona=["excursión", "estilo"]))],
     "Presupuesto inferior al mínimo viable": [
         (INITIAL_REQUEST | {"talle": 56, "presupuesto": 120000, "camisa": None},
          dict(accion="aclarar", campo="presupuesto", minimo=134000, menciona=["presupuesto", "134000"])),
@@ -52,4 +52,15 @@ CASES["Estación sin cobertura"] = [(INITIAL_REQUEST | dict(estacion="desconocid
 CASES["Otra opción junto con un aumento del presupuesto"] = [
     (INITIAL_REQUEST, TYPICAL),
     (dict(alternativa=True, presupuesto=290000), GREEN),
+]
+
+CASES["Ocasión libre con aclaración de estilo"] = [
+    (INITIAL_REQUEST | dict(evento="inauguración de una biblioteca"),
+     dict(accion="sin evidencia", campo="estilo", menciona=["biblioteca", "estilo"])),
+    (dict(estilo="elegante sport"),
+     GREEN | dict(guias=["EST-03", "GUIA-03"], pertinentes=["SAC-0451", "SAC-0388"])),
+]
+CASES["Estilo explícito en una ocasión inédita"] = [
+    (INITIAL_REQUEST | dict(evento="reencuentro informal con mis primos"),
+     GREEN | dict(guias=["EST-02", "GUIA-03"], pertinentes=["SAC-0512", "SAC-0390"])),
 ]

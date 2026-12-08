@@ -211,5 +211,72 @@
       "SAC-0602": 0.75,
       "SAC-0187": 0.8
     }
+  },
+  {
+    "id": "EST-01",
+    "campo": "estilo",
+    "nombre": "formal",
+    "coincidencias": [
+      "formal",
+      "elegante",
+      "de etiqueta"
+    ],
+    "terminos_busqueda": "marino gris oscuro",
+    "texto": "Para vestir formal con saco, priorizar tonos profundos y líneas sobrias. Un código que exija esmoquin o frac requiere verificar esas prendas por separado.",
+    "afinidades": {
+      "SAC-0417": 0.9,
+      "SAC-0390": 0.3,
+      "SAC-0388": 0.96,
+      "SAC-0233": 0.9,
+      "SAC-0451": 0.82,
+      "SAC-0512": 0.4,
+      "SAC-0602": 0.92,
+      "SAC-0187": 0.85
+    }
+  },
+  {
+    "id": "EST-02",
+    "campo": "estilo",
+    "nombre": "informal",
+    "coincidencias": [
+      "informal",
+      "casual",
+      "relajado",
+      "relajada"
+    ],
+    "terminos_busqueda": "algodón beige lino",
+    "texto": "Para una ocasión informal con saco, elegir tejidos relajados y tonos claros o fáciles de combinar.",
+    "afinidades": {
+      "SAC-0417": 0.77,
+      "SAC-0390": 0.92,
+      "SAC-0388": 0.68,
+      "SAC-0233": 0.6,
+      "SAC-0451": 0.8,
+      "SAC-0512": 0.97,
+      "SAC-0602": 0.65,
+      "SAC-0187": 0.72
+    }
+  },
+  {
+    "id": "EST-03",
+    "campo": "estilo",
+    "nombre": "elegante sport",
+    "coincidencias": [
+      "elegante sport",
+      "semiformal",
+      "smart casual"
+    ],
+    "terminos_busqueda": "verde botella azul algodón",
+    "texto": "Para elegante sport, combinar un saco de color o azul con camisa simple. El conjunto admite tejidos de textura ligera.",
+    "afinidades": {
+      "SAC-0417": 0.83,
+      "SAC-0390": 0.74,
+      "SAC-0388": 0.85,
+      "SAC-0233": 0.72,
+      "SAC-0451": 0.97,
+      "SAC-0512": 0.82,
+      "SAC-0602": 0.66,
+      "SAC-0187": 0.76
+    }
   }
 ]

@@ -1,5 +1,6 @@
 """Hilván fitting assistant. One turn per graph invocation."""
 import argparse
+from functools import partial
 import json
 import sys
 from typing import TypedDict
@@ -9,7 +10,7 @@ from langchain_core.runnables import RunnableConfig
 from langgraph.graph import END, START, StateGraph
 
 from .data import INITIAL_REQUEST, open_catalog, update_request
-from .interpreter import MODEL, interpret
+from .interpreter import MODEL, infer_occasion_style, interpret
 from .memory import session
 from .ranking import rank_options, verify_availability
 from .retrieval import search
@@ -55,7 +56,9 @@ def identify(turn: Turn, config: RunnableConfig):
 
 # punto nro 2: Recuperar candidatos con RAG
 def retrieve(turn: Turn, config: RunnableConfig):
-    evidence, problem = search(config["configurable"]["db"], turn["pedido"])
+    settings = config["configurable"]
+    infer_style = partial(infer_occasion_style, settings["model"]) if "mensaje" in turn else None
+    evidence, problem = search(settings["db"], turn["pedido"], infer_style)
     return dict(evidencia=evidence, salida=problem or {})
 
 
@@ -79,6 +82,9 @@ def present(turn: Turn):
     fields = ("id", "nombre", "precio", "talle", "unidades")
     products = [{key: item[key] for key in fields} for item in items]
     criterion = f"Para tu {request['evento']} en {request['estacion']}, el saco suma {best['aportes']['ocasion']:.2f} por ocasión y {best['aportes']['temporada']:.2f} por estación."
+    occasion = next(g for g in evidence["guias"] if g["campo"] == "evento")
+    if occasion.get("tipo") == "estilo general":
+        criterion += f" Usé la guía general de estilo {occasion['nombre']} ({occasion['id']})."
     if "combina" in best["aportes"]:
         own = next(g["nombre"] for g in evidence["guias"] if g["campo"] == "propias")
         criterion += f" Combinar con {own} aporta {best['aportes']['combina']:.2f}."

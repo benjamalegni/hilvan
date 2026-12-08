@@ -8,7 +8,7 @@ CATALOG_PATH = Path(__file__).resolve().parent.parent / "data" / "catalog.json"
 SOURCES_PATH = CATALOG_PATH.with_name("sources.json")
 INITIAL_REQUEST = dict(evento="casamiento de noche", estacion="verano", propias="pantalón negro",
                        talle=50, presupuesto=280000, camisa="M")
-FIELDS = {k: type(v) for k, v in INITIAL_REQUEST.items()} | {"color": str}
+FIELDS = {k: type(v) for k, v in INITIAL_REQUEST.items()} | {"color": str, "estilo": str}
 
 
 def normalize(text):
@@ -55,4 +55,6 @@ def update_request(state, changes):
                 (type(value) is not FIELDS[key] or (isinstance(value, int) and (value < 0 or (key == "talle" and value == 0)))
                  or (isinstance(value, str) and not value.strip()))):
             raise ValueError(f"Valor inválido para {key}.")
+    if "evento" in changes and changes["evento"] != state.get("evento"):
+        state = {key: value for key, value in state.items() if key != "estilo"}
     return {key: value for key, value in (state | changes).items() if value is not None}

@@ -19,6 +19,9 @@ CASES = [
     [(WEDDING.replace("un casamiento de noche", "una excursión a la montaña"), {"accion": "sin evidencia"})],
     [("Tengo una cena de trabajo en invierno. Llevo mi pantalón negro. Uso saco 52 y camisa M. Tengo 350000 pesos.",
       {"accion": "recomendar", "total": 150900})],
+    [("Voy a la inauguración de una biblioteca en verano. El código es elegante sport. "
+      "Tengo un pantalón negro, uso saco 50 y camisa M y puedo gastar 280000 pesos.",
+      {"accion": "recomendar", "total": 243900})],
     [(WEDDING.replace("saco 50 y ", ""), {"accion": "preguntar", "campo": "talle"}),
      ("Talle 50", {"accion": "recomendar", "total": 253400})],
 ]

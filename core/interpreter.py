@@ -43,6 +43,14 @@ def classify_alternative(model, prompt, message):
     return value
 
 
+def infer_occasion_style(model, event, options):
+    choices = options + ["especializado", "incierto"]
+    prompt = ("Clasificá la vestimenta apropiada para el evento indicado. Elegí un estilo sólo si "
+              "la descripción da motivos suficientes. Para deporte, equipo técnico, uniforme, esmoquin "
+              "obligatorio o protección respondé especializado. Ante ambigüedad respondé incierto.")
+    return chat(model, prompt, event, {"type": "string", "enum": choices})
+
+
 def interpret(model, state, message, previous=None):
     previous = previous or {}
     agreement = normalize(message).strip(" ¡!¿?.,\t\n")
@@ -62,6 +70,8 @@ def interpret(model, state, message, previous=None):
     context = {"preferencias_previas": state, "campo_preguntado": previous.get("campo")}
     data = chat(model, system + " Contexto: " + json.dumps(context, ensure_ascii=False), message, schema)
     removed = data.pop("quitar")
+    # Only an existing preference can be cancelled; first-turn extraction may echo field names here.
+    removed = [key for key in removed if key in state]
     changes = {key: value for key, value in data.items() if value is not None}
     # A color mentioned only inside the user's own garment does not restrict the jacket.
     color = normalize(changes.get("color", ""))

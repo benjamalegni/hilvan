@@ -118,8 +118,8 @@ with st.sidebar:
 
 message = None
 if not history:
-    st.write("Contame a qué evento vas o probá un caso.")
-    for column, (label, example) in zip(st.columns(2), EXAMPLES.items()):
+    st.write("¿Para qué ocasión te vestís? Podés escribirla con tus palabras.")
+    for column, (label, example) in zip(st.columns(len(EXAMPLES)), EXAMPLES.items()):
         if column.button(label):
             message = example
 
