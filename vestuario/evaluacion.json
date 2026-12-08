@@ -1,0 +1,213 @@
+[
+  {
+    "caso": "Primer candidato agotado",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "M"
+      }
+    ],
+    "esperado": {
+      "accion": "recomendar",
+      "total": 253400,
+      "ids": [
+        "SAC-0388",
+        "CAM-1102"
+      ]
+    },
+    "observado": {
+      "accion": "recomendar",
+      "propias": "pantalón negro",
+      "total": 253400,
+      "catalogo": [
+        {
+          "id": "SAC-0388",
+          "nombre": "Saco tropical azul marino",
+          "precio": 198500,
+          "talle": "50",
+          "unidades": 3
+        },
+        {
+          "id": "CAM-1102",
+          "nombre": "Camisa lino-algodón blanca",
+          "precio": 54900,
+          "talle": "M",
+          "unidades": 12
+        }
+      ],
+      "criterio": "Afinidad con boda nocturna y verano y con el pantalón negro declarado.",
+      "guias": [
+        {
+          "id": "GUIA-12",
+          "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+        },
+        {
+          "id": "GUIA-07",
+          "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+        },
+        {
+          "id": "GUIA-03",
+          "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+        }
+      ]
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Falta talle",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": null,
+        "presupuesto": 280000,
+        "camisa": "M"
+      }
+    ],
+    "esperado": {
+      "accion": "preguntar",
+      "campo": "talle"
+    },
+    "observado": {
+      "accion": "preguntar",
+      "campo": "talle"
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Fuera del corpus",
+    "entradas": [
+      {
+        "evento": "excursión de montaña",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "M"
+      }
+    ],
+    "esperado": {
+      "accion": "sin evidencia"
+    },
+    "observado": {
+      "accion": "sin evidencia",
+      "detalle": "Las guías cubren bodas de noche en verano."
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Presupuesto insuficiente",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 56,
+        "presupuesto": 120000,
+        "camisa": null
+      }
+    ],
+    "esperado": {
+      "accion": "aclarar",
+      "minimo": 134000
+    },
+    "observado": {
+      "accion": "aclarar",
+      "minimo": 134000,
+      "detalle": "El presupuesto no alcanza. ¿Podés subirlo a $134000?"
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Cambio de color y presupuesto",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "M"
+      },
+      {
+        "color": "verde"
+      },
+      {
+        "presupuesto": 230000
+      }
+    ],
+    "esperado": {
+      "accion": "recomendar",
+      "total": 227900,
+      "ids": [
+        "SAC-0451",
+        "CAM-1150"
+      ]
+    },
+    "observado": {
+      "accion": "recomendar",
+      "propias": "pantalón negro",
+      "total": 227900,
+      "catalogo": [
+        {
+          "id": "SAC-0451",
+          "nombre": "Saco mezcla lino verde botella",
+          "precio": 189000,
+          "talle": "50",
+          "unidades": 2
+        },
+        {
+          "id": "CAM-1150",
+          "nombre": "Camisa algodón blanca",
+          "precio": 38900,
+          "talle": "M",
+          "unidades": 7
+        }
+      ],
+      "criterio": "Afinidad con boda nocturna y verano y con el pantalón negro declarado.",
+      "guias": [
+        {
+          "id": "GUIA-12",
+          "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+        },
+        {
+          "id": "GUIA-07",
+          "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+        },
+        {
+          "id": "GUIA-03",
+          "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+        }
+      ]
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Sin stock de camisa",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "XL"
+      }
+    ],
+    "esperado": {
+      "accion": "aclarar",
+      "campo": "camisa"
+    },
+    "observado": {
+      "accion": "aclarar",
+      "campo": "camisa",
+      "detalle": "No hay camisas en talle XL. ¿Querés usar una propia o probar otro talle de camisa?"
+    },
+    "aprobado": true
+  }
+]

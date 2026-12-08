@@ -1,0 +1,141 @@
+{
+  "casos": [
+    {
+      "caso": "típico",
+      "entrada": [
+        "P01",
+        "Control de presión",
+        2
+      ],
+      "esperado": {
+        "accion": "resumir",
+        "ids": [
+          "N01"
+        ],
+        "prediccion_inasistencia": true
+      },
+      "observado": {
+        "accion": "resumir",
+        "paciente": "P01",
+        "declarado": {
+          "motivo": "Control de presión",
+          "ausencias_previas": 2
+        },
+        "prediccion_inasistencia": true,
+        "antecedentes": [
+          {
+            "id": "N01",
+            "paciente": "P01",
+            "fecha": "2026-02-02",
+            "texto": "Hipertensión. Solicitó control de presión por la mañana."
+          }
+        ],
+        "faltantes": [],
+        "observacion": "Antecedentes recuperados."
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "dato faltante",
+      "entrada": [
+        "P01",
+        "Hipertensión",
+        null
+      ],
+      "esperado": {
+        "accion": "pedir_datos",
+        "faltantes": [
+          "ausencias_previas"
+        ]
+      },
+      "observado": {
+        "accion": "pedir_datos",
+        "faltantes": [
+          "ausencias_previas"
+        ]
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "sin evidencia",
+      "entrada": [
+        "P01",
+        "Cefalea",
+        0
+      ],
+      "esperado": {
+        "accion": "resumir",
+        "ids": [],
+        "prediccion_inasistencia": false,
+        "observacion": "Sin antecedentes pertinentes en el corpus."
+      },
+      "observado": {
+        "accion": "resumir",
+        "paciente": "P01",
+        "declarado": {
+          "motivo": "Cefalea",
+          "ausencias_previas": 0
+        },
+        "prediccion_inasistencia": false,
+        "antecedentes": [],
+        "faltantes": [],
+        "observacion": "Sin antecedentes pertinentes en el corpus."
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "dato inválido",
+      "entrada": [
+        "P02",
+        "Hipertensión",
+        -1
+      ],
+      "esperado": {
+        "accion": "corregir_dato"
+      },
+      "observado": {
+        "accion": "corregir_dato",
+        "detalle": "Ingresá un entero mayor o igual a cero para las ausencias previas."
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "aislamiento",
+      "entrada": [
+        "P02",
+        "Control de presión",
+        1
+      ],
+      "esperado": {
+        "accion": "resumir",
+        "ids": [
+          "N03"
+        ],
+        "prediccion_inasistencia": false
+      },
+      "observado": {
+        "accion": "resumir",
+        "paciente": "P02",
+        "declarado": {
+          "motivo": "Control de presión",
+          "ausencias_previas": 1
+        },
+        "prediccion_inasistencia": false,
+        "antecedentes": [
+          {
+            "id": "N03",
+            "paciente": "P02",
+            "fecha": "2026-04-04",
+            "texto": "Hipertensión. Prefiere realizar el control de presión por la tarde."
+          }
+        ],
+        "faltantes": [],
+        "observacion": "Antecedentes recuperados."
+      },
+      "aprobado": true
+    }
+  ],
+  "umbral": 2,
+  "n_evaluacion": 4,
+  "exactitud": 0.75
+}
