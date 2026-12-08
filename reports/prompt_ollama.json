@@ -1,0 +1,184 @@
+{
+  "modelo": "qwen2.5:3b",
+  "backend": "Ollama, temperatura 0",
+  "semilla": 42,
+  "desarrollo": [
+    [
+      "Ese saco no me convence, mostrame otro.",
+      true
+    ],
+    [
+      "¿Qué más hay para elegir?",
+      true
+    ],
+    [
+      "Busquemos una opción distinta.",
+      true
+    ],
+    [
+      "Pasemos al siguiente modelo.",
+      true
+    ],
+    [
+      "Ahora quiero talle 48.",
+      false
+    ],
+    [
+      "Me quedo con ese, gracias.",
+      false
+    ],
+    [
+      "No quiero otra opción.",
+      false
+    ],
+    [
+      "El límite ahora es de 190000 pesos.",
+      false
+    ]
+  ],
+  "genes": [
+    "Ya recibió una recomendación y quiere ver una distinta: true.",
+    "«¿Tenés algo más?» y «otra opción, por favor» son true.",
+    "Cambiar solamente color, presupuesto o talle es false.",
+    "Conservar o rechazar explícitamente otra opción es false."
+  ],
+  "generaciones": [
+    {
+      "evaluados": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "frontera": [
+        0,
+        1
+      ]
+    },
+    {
+      "evaluados": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "frontera": [
+        0,
+        1
+      ]
+    },
+    {
+      "evaluados": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        9
+      ],
+      "frontera": [
+        0,
+        1
+      ]
+    }
+  ],
+  "objetivos": [
+    "aciertos positivos",
+    "aciertos negativos",
+    "-caracteres"
+  ],
+  "scores": {
+    "0": [
+      2,
+      4,
+      -108
+    ],
+    "1": [
+      4,
+      4,
+      -170
+    ],
+    "2": [
+      2,
+      4,
+      -164
+    ],
+    "4": [
+      2,
+      4,
+      -163
+    ],
+    "8": [
+      1,
+      4,
+      -166
+    ],
+    "3": [
+      4,
+      4,
+      -226
+    ],
+    "9": [
+      3,
+      4,
+      -228
+    ],
+    "5": [
+      4,
+      4,
+      -225
+    ]
+  },
+  "ganador": 1,
+  "prompt": "Respondé true si la persona solicita otro conjunto u otro modelo de saco. Respondé false en los demás casos. Ya recibió una recomendación y quiere ver una distinta: true.",
+  "reserva": {
+    "base": [
+      {
+        "texto": "¿Hay algún modelo diferente para ver?",
+        "esperado": true,
+        "observado": true
+      },
+      {
+        "texto": "Quiero ver el siguiente.",
+        "esperado": true,
+        "observado": false
+      },
+      {
+        "texto": "Dejemos el mismo saco y cambiemos la camisa a M.",
+        "esperado": false,
+        "observado": false
+      },
+      {
+        "texto": "Mi tope son doscientos mil pesos.",
+        "esperado": false,
+        "observado": false
+      }
+    ],
+    "seleccionado": [
+      {
+        "texto": "¿Hay algún modelo diferente para ver?",
+        "esperado": true,
+        "observado": true
+      },
+      {
+        "texto": "Quiero ver el siguiente.",
+        "esperado": true,
+        "observado": true
+      },
+      {
+        "texto": "Dejemos el mismo saco y cambiemos la camisa a M.",
+        "esperado": false,
+        "observado": false
+      },
+      {
+        "texto": "Mi tope son doscientos mil pesos.",
+        "esperado": false,
+        "observado": false
+      }
+    ]
+  }
+}

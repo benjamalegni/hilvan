@@ -41,7 +41,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -258,9 +259,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -296,6 +376,21 @@
             "detalle": "¿Qué talle de saco usás?",
             "evidencia": {}
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -335,7 +430,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -552,9 +648,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "presupuesto": 280000,
+            "camisa": "M",
+            "talle": 50
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "presupuesto": 280000,
+            "camisa": "M",
+            "talle": 50
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -591,6 +766,23 @@
             "detalle": "Para excursión de montaña, ¿qué estilo querés llevar: formal, informal, elegante sport?",
             "evidencia": {}
           },
+          "pedido_esperado": {
+            "evento": "excursión de montaña",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "excursión de montaña",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -626,7 +818,7 @@
             "accion": "aclarar",
             "campo": "presupuesto",
             "minimo": 134000,
-            "detalle": "El presupuesto es de $120000. ¿Podés subirlo a $134000?",
+            "detalle": "La compra más económica cuesta $134000 y tu presupuesto es de $120000. ¿Podés subirlo a $134000?",
             "evidencia": {
               "guias": [
                 {
@@ -697,9 +889,74 @@
                   "categoria": "saco",
                   "similitud": 0.086711
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "56",
+                  "precio": 219900,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "56",
+                  "precio": 134000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "56",
+                  "precio": 198500,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "56",
+                  "precio": 189000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "56",
+                  "precio": 109900,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "56",
+                  "precio": 112000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "56",
+                  "precio": 189000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "56",
+                  "precio": 259000,
+                  "unidades": null
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 56,
+            "presupuesto": 120000
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 56,
+            "presupuesto": 120000
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -731,7 +988,8 @@
               }
             ],
             "total": 134000,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.85 por ocasión y 1.00 por estación. Combinar con pantalón negro aporta 0.80.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.85 por ocasión y 1.00 por estación. Combinar con pantalón negro aporta 0.80. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -843,9 +1101,74 @@
                   "categoria": "saco",
                   "similitud": 0.086711
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "56",
+                  "precio": 219900,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "56",
+                  "precio": 134000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "56",
+                  "precio": 198500,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "56",
+                  "precio": 189000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "56",
+                  "precio": 109900,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "56",
+                  "precio": 112000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "56",
+                  "precio": 189000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "56",
+                  "precio": 259000,
+                  "unidades": null
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 56,
+            "presupuesto": 134000
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 56,
+            "presupuesto": 134000
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -896,7 +1219,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -1113,9 +1437,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -1155,7 +1558,8 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. El saco cumple tu preferencia de color (verde).",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. La compra cumple tu preferencia de color (verde). La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -1300,9 +1704,90 @@
                   "categoria": "camisa",
                   "similitud": 0.322749
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "verde"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "verde"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -1342,7 +1827,8 @@
               }
             ],
             "total": 227900,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. El saco cumple tu preferencia de color (verde).",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La compra cumple tu preferencia de color (verde). La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -1469,9 +1955,90 @@
                   "categoria": "camisa",
                   "similitud": 0.322749
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 230000,
+            "camisa": "M",
+            "color": "verde"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 230000,
+            "camisa": "M",
+            "color": "verde"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -1588,9 +2155,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "XL",
+                  "precio": 38900,
+                  "unidades": null
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "XL",
+                  "precio": 54900,
+                  "unidades": null
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "XL"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "XL"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -1708,9 +2354,90 @@
                   "categoria": "camisa",
                   "similitud": 0.322749
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "gris"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "gris"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -1762,7 +2489,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. El saco cumple tu preferencia de color (azul).",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La compra cumple tu preferencia de color (azul). La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -1907,9 +2635,90 @@
                   "categoria": "camisa",
                   "similitud": 0.322749
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -1949,7 +2758,8 @@
               }
             ],
             "total": 237400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. El saco cumple tu preferencia de color (azul).",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La compra cumple tu preferencia de color (azul). La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -2076,9 +2886,90 @@
                   "categoria": "camisa",
                   "similitud": 0.322749
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -2183,9 +3074,90 @@
                   "categoria": "camisa",
                   "similitud": 0.322749
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -2236,7 +3208,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -2453,9 +3426,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -2495,7 +3547,8 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -2676,9 +3729,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -2729,7 +3861,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. El catálogo carece de una guía específica para combinar con pantalón azul. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -2928,9 +4061,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón azul",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón azul",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -2989,7 +4201,8 @@
               }
             ],
             "total": 148800,
-            "criterio": "Para tu cumpleaños en primavera, el saco suma 0.95 por ocasión y 1.00 por estación.",
+            "criterio": "Para tu cumpleaños en primavera, consulté GUIA-09 (cumpleaños) y GUIA-05 (primavera). El saco suma 0.95 por ocasión y 1.00 por estación. GUIA-09: «En cumpleaños se admiten sacos relajados de algodón o lino blanco. Para una fiesta en clima frío, el terciopelo aporta textura.»",
+            "fuente_explicacion": "GUIA-09",
             "ranking": {
               "semantico": [
                 [
@@ -3222,9 +4435,88 @@
                   "categoria": "camisa",
                   "similitud": 0.745356
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "cumpleaños",
+            "estacion": "primavera",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "cumpleaños",
+            "estacion": "primavera",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -3273,7 +4565,8 @@
               }
             ],
             "total": 164800,
-            "criterio": "Para tu boda de día en verano, el saco suma 0.98 por ocasión y 1.00 por estación. La camisa de lino suma 0.02.",
+            "criterio": "Para tu boda de día en verano, consulté GUIA-08 (casamiento de día) y GUIA-03 (verano). El saco suma 0.98 por ocasión y 1.00 por estación. La camisa de lino suma 0.02. GUIA-08: «Para bodas de día, el azul y el beige admiten camisas claras. Reservar el blanco integral para los protagonistas.»",
+            "fuente_explicacion": "GUIA-08",
             "ranking": {
               "semantico": [
                 [
@@ -3472,9 +4765,88 @@
                   "categoria": "camisa",
                   "similitud": 0.580948
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "boda de día",
+            "estacion": "verano",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "boda de día",
+            "estacion": "verano",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -3523,7 +4895,8 @@
               }
             ],
             "total": 150900,
-            "criterio": "Para tu cena de trabajo en invierno, el saco suma 0.95 por ocasión y 1.00 por estación.",
+            "criterio": "Para tu cena de trabajo en invierno, consulté GUIA-10 (cena de trabajo) y GUIA-04 (invierno). El saco suma 0.95 por ocasión y 1.00 por estación. GUIA-10: «Para una cena de trabajo, preferir azul marino o gris y una camisa sobria. La lana oscura funciona bien cuando refresca.»",
+            "fuente_explicacion": "GUIA-10",
             "ranking": {
               "semantico": [
                 [
@@ -3654,9 +5027,88 @@
                   "categoria": "camisa",
                   "similitud": 0.062994
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0187",
+                  "talle": "52",
+                  "precio": 112000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "52",
+                  "precio": 134000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "52",
+                  "precio": 198500,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "52",
+                  "precio": 219900,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "52",
+                  "precio": 189000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "52",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "52",
+                  "precio": 109900,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "52",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "cena de trabajo",
+            "estacion": "invierno",
+            "propias": "ninguna",
+            "talle": 52,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "cena de trabajo",
+            "estacion": "invierno",
+            "propias": "ninguna",
+            "talle": 52,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -3706,7 +5158,8 @@
               }
             ],
             "total": 297900,
-            "criterio": "Para tu graduación en otoño, el saco suma 0.98 por ocasión y 0.90 por estación.",
+            "criterio": "Para tu graduación en otoño, consulté GUIA-11 (graduación) y GUIA-06 (otoño). El saco suma 0.98 por ocasión y 0.90 por estación. GUIA-11: «Para una graduación se sugieren sacos de tonos profundos. El verde botella y el bordó dan contraste con una camisa clara.»",
+            "fuente_explicacion": "GUIA-11",
             "ranking": {
               "semantico": [
                 [
@@ -3939,9 +5392,88 @@
                   "categoria": "camisa",
                   "similitud": 0.077152
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "graduación",
+            "estacion": "otoño",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "graduación",
+            "estacion": "otoño",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -3978,6 +5510,23 @@
             "detalle": "¿Cuál corresponde a tu evento: casamiento de noche, casamiento de día?",
             "evidencia": {}
           },
+          "pedido_esperado": {
+            "evento": "boda",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "boda",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -4014,6 +5563,23 @@
             "detalle": "Para estacion, las guías contemplan verano, invierno, primavera, otoño. ¿Cuál corresponde a tu pedido?",
             "evidencia": {}
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "desconocida",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "desconocida",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -4064,7 +5630,8 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -4281,9 +5848,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -4324,7 +5970,8 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
             "ranking": {
               "semantico": [
                 [
@@ -4505,9 +6152,88 @@
                   "categoria": "camisa",
                   "similitud": 0.331133
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 290000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 290000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -4544,6 +6270,23 @@
             "detalle": "Para inauguración de una biblioteca, ¿qué estilo querés llevar: formal, informal, elegante sport?",
             "evidencia": {}
           },
+          "pedido_esperado": {
+            "evento": "inauguración de una biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "inauguración de una biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -4591,7 +6334,8 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para tu inauguración de una biblioteca en verano, el saco suma 0.97 por ocasión y 0.95 por estación. Usé la guía general de estilo elegante sport (EST-03). Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
+            "criterio": "Para tu inauguración de una biblioteca en verano, consulté EST-03 (elegante sport) y GUIA-03 (verano). El saco suma 0.97 por ocasión y 0.95 por estación. Usé la guía general de estilo elegante sport (EST-03). Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. EST-03: «Para elegante sport, combinar un saco de color o azul con camisa simple. El conjunto admite tejidos de textura ligera.»",
+            "fuente_explicacion": "EST-03",
             "ranking": {
               "semantico": [
                 [
@@ -4846,9 +6590,90 @@
                   "categoria": "camisa",
                   "similitud": 0.353553
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "inauguración de una biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "estilo": "elegante sport"
+          },
+          "pedido_observado": {
+            "evento": "inauguración de una biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "estilo": "elegante sport"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -4907,7 +6732,8 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para tu reencuentro informal con mis primos en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Usé la guía general de estilo informal (EST-02). Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
+            "criterio": "Para tu reencuentro informal con mis primos en verano, consulté EST-02 (informal) y GUIA-03 (verano). El saco suma 0.80 por ocasión y 0.95 por estación. Usé la guía general de estilo informal (EST-02). Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. EST-02: «Para una ocasión informal con saco, elegir tejidos relajados y tonos claros o fáciles de combinar.»",
+            "fuente_explicacion": "EST-02",
             "ranking": {
               "semantico": [
                 [
@@ -5162,9 +6988,2566 @@
                   "categoria": "camisa",
                   "similitud": 0.615457
                 }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                }
               ]
             }
           },
+          "pedido_esperado": {
+            "evento": "reencuentro informal con mis primos",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "reencuentro informal con mis primos",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Camisa pedida sin talle",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": null,
+            "compra": "conjunto"
+          },
+          "esperado": {
+            "accion": "preguntar",
+            "campo": "camisa",
+            "menciona": [
+              "talle",
+              "camisa"
+            ]
+          },
+          "observado": {
+            "accion": "preguntar",
+            "campo": "camisa",
+            "detalle": "¿Qué talle de camisa usás?",
+            "evidencia": {}
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "compra": "conjunto"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "compra": "conjunto"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "camisa": "M"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0388",
+              "CAM-1102"
+            ],
+            "total": 253400
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0388",
+                "nombre": "Saco tropical azul marino",
+                "precio": 198500,
+                "talle": "50",
+                "unidades": 3
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 253400,
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.67,
+                  "similitud": 0.538367
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.65,
+                  "similitud": 0.545729
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.57,
+                  "similitud": 0.527236
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.55,
+                  "similitud": 0.534598
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 1.87,
+                  "similitud": 0.338495
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.85,
+                  "similitud": 0.345857
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "nombre": "casamiento de noche",
+                "campo": "evento"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.802955
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.723339
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.086711
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.331133
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "compra": "conjunto",
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "compra": "conjunto",
+            "camisa": "M"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Saco propio y compra sólo de camisa",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "saco azul y pantalón negro",
+            "talle": null,
+            "presupuesto": 60000,
+            "camisa": "M",
+            "compra": "camisa"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "CAM-1102"
+            ],
+            "total": 54900,
+            "pertinentes": [
+              "CAM-1102",
+              "CAM-1150"
+            ]
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "saco azul y pantalón negro",
+            "catalogo": [
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 54900,
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). La camisa disponible es camisa lino-algodón blanca. La camisa de lino suma 0.02. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
+            "ranking": {
+              "semantico": [
+                [
+                  "CAM-1150"
+                ],
+                [
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 0.02,
+                  "similitud": 0.307729
+                },
+                {
+                  "ids": [
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 0,
+                  "similitud": 0.321412
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "nombre": "casamiento de noche",
+                "campo": "evento"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.321412
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.307729
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "saco azul y pantalón negro",
+            "presupuesto": 60000,
+            "camisa": "M",
+            "compra": "camisa"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "saco azul y pantalón negro",
+            "presupuesto": 60000,
+            "camisa": "M",
+            "compra": "camisa"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Color excluido",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": null,
+            "compra": "saco",
+            "sin_color": "azul"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0451"
+            ],
+            "total": 189000
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0451",
+                "nombre": "Saco mezcla lino verde botella",
+                "precio": 189000,
+                "talle": "50",
+                "unidades": 2
+              }
+            ],
+            "total": 189000,
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0451"
+                ],
+                [
+                  "SAC-0512"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0451"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8
+                  },
+                  "puntaje": 2.55,
+                  "similitud": 0.723339
+                },
+                {
+                  "ids": [
+                    "SAC-0512"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3
+                  },
+                  "puntaje": 1.85,
+                  "similitud": 0.345857
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "nombre": "casamiento de noche",
+                "campo": "evento"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.802955
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.723339
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.086711
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "compra": "saco",
+            "sin_color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "compra": "saco",
+            "sin_color": "azul"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Alternativa disponible al aceptar un nuevo tope",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 237400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0388",
+              "CAM-1150"
+            ],
+            "total": 237400
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0388",
+                "nombre": "Saco tropical azul marino",
+                "precio": 198500,
+                "talle": "50",
+                "unidades": 3
+              },
+              {
+                "id": "CAM-1150",
+                "nombre": "Camisa algodón blanca",
+                "precio": 38900,
+                "talle": "M",
+                "unidades": 7
+              }
+            ],
+            "total": 237400,
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La compra cumple tu preferencia de color (azul). La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.65,
+                  "similitud": 0.559862
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "nombre": "casamiento de noche",
+                "campo": "evento"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.838525
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.782624
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.726722
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.705024
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.084515
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.322749
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 237400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 237400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "alternativa": true
+          },
+          "esperado": {
+            "accion": "aclarar",
+            "campo": "presupuesto",
+            "minimo": 253400,
+            "menciona": [
+              "alternativa",
+              "253400"
+            ]
+          },
+          "observado": {
+            "accion": "aclarar",
+            "campo": "presupuesto",
+            "minimo": 253400,
+            "detalle": "La alternativa más económica cuesta $253400 y tu presupuesto es de $237400. ¿Podés subirlo a $253400?",
+            "alternativa_pendiente": true,
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.838525
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.782624
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.726722
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.705024
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.084515
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.322749
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 237400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 237400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "presupuesto": 253400
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0388",
+              "CAM-1102"
+            ],
+            "total": 253400
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0388",
+                "nombre": "Saco tropical azul marino",
+                "precio": 198500,
+                "talle": "50",
+                "unidades": 3
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 253400,
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La compra cumple tu preferencia de color (azul). La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.67,
+                  "similitud": 0.552686
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "nombre": "casamiento de noche",
+                "campo": "evento"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.838525
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.782624
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.726722
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.705024
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.084515
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.322749
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 253400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 253400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "alternativa": true
+          },
+          "esperado": {
+            "accion": "aclarar",
+            "campo": "alternativa",
+            "menciona": [
+              "viste"
+            ]
+          },
+          "observado": {
+            "accion": "aclarar",
+            "campo": "alternativa",
+            "detalle": "Ya viste todos los conjuntos compatibles. ¿Qué preferencia aceptarías cambiar?",
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.838525
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.782624
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.726722
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.705024
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.084515
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.3371
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.322749
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 253400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 253400,
+            "camisa": "M",
+            "color": "azul"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Un cambio de evento reemplaza el código anterior",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "inauguración de biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "estilo": "elegante sport"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0451",
+              "CAM-1102"
+            ],
+            "total": 243900,
+            "guias": [
+              "EST-03",
+              "GUIA-03"
+            ],
+            "pertinentes": [
+              "SAC-0451",
+              "SAC-0388"
+            ]
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0451",
+                "nombre": "Saco mezcla lino verde botella",
+                "precio": 189000,
+                "talle": "50",
+                "unidades": 2
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 243900,
+            "criterio": "Para tu inauguración de biblioteca en verano, consulté EST-03 (elegante sport) y GUIA-03 (verano). El saco suma 0.97 por ocasión y 0.95 por estación. Usé la guía general de estilo elegante sport (EST-03). Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. EST-03: «Para elegante sport, combinar un saco de color o azul con camisa simple. El conjunto admite tejidos de textura ligera.»",
+            "fuente_explicacion": "EST-03",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0390",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0390",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.97,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.74,
+                  "similitud": 0.55987
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.97,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.72,
+                  "similitud": 0.5679
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.85,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.62,
+                  "similitud": 0.545479
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.85,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.6,
+                  "similitud": 0.553508
+                },
+                {
+                  "ids": [
+                    "SAC-0390",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.74,
+                    "temporada": 1.0,
+                    "combina": 0.6,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.36,
+                  "similitud": 0.331062
+                },
+                {
+                  "ids": [
+                    "SAC-0390",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.74,
+                    "temporada": 1.0,
+                    "combina": 0.6,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.34,
+                  "similitud": 0.339091
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.82,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.14,
+                  "similitud": 0.369188
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.82,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.12,
+                  "similitud": 0.377217
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "EST-03",
+                "texto": "Para elegante sport, combinar un saco de color o azul con camisa simple. El conjunto admite tejidos de textura ligera.",
+                "nombre": "elegante sport",
+                "campo": "evento",
+                "tipo": "estilo general"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "EST-03",
+                  "texto": "Para elegante sport, combinar un saco de color o azul con camisa simple. El conjunto admite tejidos de textura ligera.",
+                  "nombre": "elegante sport",
+                  "campo": "evento",
+                  "tipo": "estilo general"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.758583
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.7298
+                },
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.7298
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.677672
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.377217
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.300965
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.300965
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.078811
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.377217
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.361158
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "inauguración de biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "estilo": "elegante sport"
+          },
+          "pedido_observado": {
+            "evento": "inauguración de biblioteca",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M",
+            "estilo": "elegante sport"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "evento": "casamiento de noche"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0388",
+              "CAM-1102"
+            ],
+            "total": 253400
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0388",
+                "nombre": "Saco tropical azul marino",
+                "precio": 198500,
+                "talle": "50",
+                "unidades": 3
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 253400,
+            "criterio": "Para tu casamiento de noche en verano, consulté GUIA-07 (casamiento de noche) y GUIA-03 (verano). El saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. La primera ficha recuperada, SAC-0417, tiene 0 unidades en talle 50. GUIA-07: «Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.»",
+            "fuente_explicacion": "GUIA-07",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.67,
+                  "similitud": 0.538367
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.65,
+                  "similitud": 0.545729
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.57,
+                  "similitud": 0.527236
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.55,
+                  "similitud": 0.534598
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 1.87,
+                  "similitud": 0.338495
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.85,
+                  "similitud": 0.345857
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "nombre": "casamiento de noche",
+                "campo": "evento"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "nombre": "verano",
+                "campo": "estacion"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "nombre": "pantalón negro",
+                "campo": "propias"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "nombre": "casamiento de noche",
+                  "campo": "evento"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "nombre": "verano",
+                  "campo": "estacion"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "nombre": "pantalón negro",
+                  "campo": "propias"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.802955
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.723339
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.086711
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.331133
+                }
+              ],
+              "inventario": [
+                {
+                  "id": "SAC-0417",
+                  "talle": "50",
+                  "precio": 219900,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0233",
+                  "talle": "50",
+                  "precio": 134000,
+                  "unidades": 0
+                },
+                {
+                  "id": "SAC-0388",
+                  "talle": "50",
+                  "precio": 198500,
+                  "unidades": 3
+                },
+                {
+                  "id": "SAC-0451",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0512",
+                  "talle": "50",
+                  "precio": 109900,
+                  "unidades": 4
+                },
+                {
+                  "id": "SAC-0187",
+                  "talle": "50",
+                  "precio": 112000,
+                  "unidades": null
+                },
+                {
+                  "id": "SAC-0390",
+                  "talle": "50",
+                  "precio": 189000,
+                  "unidades": 2
+                },
+                {
+                  "id": "SAC-0602",
+                  "talle": "50",
+                  "precio": 259000,
+                  "unidades": 1
+                },
+                {
+                  "id": "CAM-1150",
+                  "talle": "M",
+                  "precio": 38900,
+                  "unidades": 7
+                },
+                {
+                  "id": "CAM-1102",
+                  "talle": "M",
+                  "precio": 54900,
+                  "unidades": 12
+                }
+              ]
+            }
+          },
+          "pedido_esperado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "pedido_observado": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "contexto": true,
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Compra fuera de catálogo",
+      "turnos": [
+        {
+          "entrada": {
+            "compra": "otra"
+          },
+          "esperado": {
+            "accion": "sin evidencia",
+            "campo": "compra",
+            "menciona": [
+              "sacos",
+              "camisas"
+            ]
+          },
+          "observado": {
+            "accion": "sin evidencia",
+            "campo": "compra",
+            "detalle": "El catálogo ofrece sacos y camisas. ¿Te sirve buscar alguna de esas prendas?",
+            "evidencia": {}
+          },
+          "pedido_esperado": {
+            "compra": "otra"
+          },
+          "pedido_observado": {
+            "compra": "otra"
+          },
+          "contexto": true,
           "metricas": {
             "pertinencia": true,
             "fidelidad": true,
@@ -5176,5 +9559,5 @@
       "aprobado": true
     }
   ],
-  "aprobados": 16
+  "aprobados": 22
 }

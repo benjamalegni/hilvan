@@ -1,6 +1,8 @@
 __pycache__/
 .venv/
+.idea/
 .env
 
 .hilvan/
 .deepeval/
+/tp-modulo-6-entrega.zip

@@ -64,3 +64,35 @@ CASES["Estilo explícito en una ocasión inédita"] = [
     (INITIAL_REQUEST | dict(evento="reencuentro informal con mis primos"),
      GREEN | dict(guias=["EST-02", "GUIA-03"], pertinentes=["SAC-0512", "SAC-0390"])),
 ]
+
+CASES["Camisa pedida sin talle"] = [
+    (INITIAL_REQUEST | dict(compra="conjunto", camisa=None),
+     dict(accion="preguntar", campo="camisa", menciona=["talle", "camisa"])),
+    ({"camisa": "M"}, TYPICAL),
+]
+CASES["Saco propio y compra sólo de camisa"] = [
+    (INITIAL_REQUEST | dict(compra="camisa", talle=None, presupuesto=60000,
+                            propias="saco azul y pantalón negro"),
+     dict(accion="recomendar", ids=["CAM-1102"], total=54900, pertinentes=["CAM-1102", "CAM-1150"])),
+]
+CASES["Color excluido"] = [
+    (INITIAL_REQUEST | dict(compra="saco", camisa=None, sin_color="azul"),
+     dict(accion="recomendar", ids=["SAC-0451"], total=189000)),
+]
+
+CASES["Alternativa disponible al aceptar un nuevo tope"] = [
+    (INITIAL_REQUEST | dict(color="azul", presupuesto=237400),
+     dict(accion="recomendar", ids=["SAC-0388", "CAM-1150"], total=237400)),
+    (dict(alternativa=True),
+     dict(accion="aclarar", campo="presupuesto", minimo=253400, menciona=["alternativa", "253400"])),
+    (dict(presupuesto=253400), TYPICAL),
+    (dict(alternativa=True), dict(accion="aclarar", campo="alternativa", menciona=["viste"])),
+]
+CASES["Un cambio de evento reemplaza el código anterior"] = [
+    (INITIAL_REQUEST | dict(evento="inauguración de biblioteca", estilo="elegante sport"),
+     GREEN | dict(guias=["EST-03", "GUIA-03"], pertinentes=["SAC-0451", "SAC-0388"])),
+    (dict(evento="casamiento de noche"), TYPICAL),
+]
+CASES["Compra fuera de catálogo"] = [
+    (dict(compra="otra"), dict(accion="sin evidencia", campo="compra", menciona=["sacos", "camisas"])),
+]

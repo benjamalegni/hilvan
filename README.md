@@ -1,6 +1,6 @@
 # Probador Hilván
 
-Trabajo práctico de Aplicaciones con agentes, LLMs y RAG · Módulo 6
+Trabajo práctico de Aplicaciones con agentes, LLMs y RAG · Módulo 6 · Tema 2, asistente de vestuario
 
 **Integrante:** Luka Benjamin Malegni.
 
@@ -12,12 +12,12 @@ Asistente conversacional en español para quien busca qué ponerse en una ocasi�
 
 **Alcance y fuentes.** El prototipo combina ropa propia con ocho sacos y dos camisas de un inventario simulado en pesos argentinos. Trece guías editoriales respaldan la ocasión, la estación y la combinación. Las ocasiones se describen libremente. Si faltan datos o el catálogo resulta insuficiente, el asistente pide una aclaración. [Inventario](data/catalog.json) · [Guías](data/sources.json)
 
-**Decisiones.** LangGraph decide cuándo preguntar, recuperar, verificar u ordenar. Qwen interpreta lenguaje libre. SQLite contrasta los candidatos con el inventario antes de calcular los dos rankings. Atlas guarda el historial para retomar un pedido desde Streamlit. La prueba con dos sesiones recuperó las preferencias y ofreció SAC-0451 después de SAC-0388. [Diagrama y pasos del flujo](#qué-hace-cada-paso-de-langgraph) · [Prueba de persistencia](#memoria-del-chat-para-la-cátedra)
+**Decisiones.** LangGraph dirige las preguntas, la recuperación, la verificación y el ordenamiento. Qwen interpreta lenguaje libre y selecciona una cita entre las guías recuperadas. SQLite comprueba los candidatos contra el inventario antes de ordenar. Streamlit guarda el historial en disco o, con una URI configurada, en Atlas. Al retomar una sesión y pedir otra opción, el asistente conserva las preferencias. [Diagrama y pasos del flujo](#qué-hace-cada-paso-de-langgraph) · [Prueba de persistencia](#memoria-del-chat-para-la-cátedra)
 
 | Evaluación | Resultado observado | Archivos para reproducirla |
 |---|---|---|
-| Restricciones, fuentes y decisiones | 16 casos, 28 turnos aprobados. Un pedido viable costó $253.400. Otro requirió subir el presupuesto a $134.000. También se probaron datos faltantes, falta de evidencia, agotados y cambios de preferencia. | [Casos](benchmark/cases.py) · [Rúbrica](benchmark/rubric.py) · [Resultados por turno](reports/evaluation_deepeval.json) |
-| Conversación con Qwen | 12 turnos aprobados en siete conversaciones. Al pedir otra opción se conservó la camisa y se preguntó qué cambiar al agotarse los conjuntos viables. | [Prueba](benchmark/validate_chat.py) · [Mensajes y salidas](reports/chat_evaluation.json) |
+| Restricciones, fuentes y decisiones | 22 casos y 39 turnos aprobados. Un pedido viable costó $253.400. Otro requirió subir el presupuesto a $134.000. Se comprobó el stock de cada ficha consultada. | [Casos](benchmark/cases.py) · [Rúbrica](benchmark/rubric.py) · [Resultados por turno](reports/evaluation_deepeval.json) |
+| Conversación con Qwen | 21 turnos aprobados en once conversaciones. Ante un tope de $230.000, el asistente encontró una alternativa a $243.900, pidió permiso y esperó la confirmación antes de recomendarla. | [Prueba](benchmark/validate_chat.py) · [Mensajes y salidas](reports/chat_evaluation.json) |
 | Compatibilidad y explicación | En la boda de verano, el bono de lino de 0,02 hizo subir la camisa CAM-1102 del segundo al primer puesto entre los conjuntos viables. | [Análisis](benchmark/analyze.py) · [Comparación](reports/comparison.json) |
 | Cobertura y drift | De 60 pedidos por talle, hubo 55 recomendaciones en 52 y ninguna en 54. El detector alertó en la ventana simulada de presupuestos menores y el control quedó sin alerta. | [Experimento](benchmark/coverage_drift.py) · [Mediciones](reports/coverage_drift.json) |
 
@@ -46,7 +46,7 @@ Los nombres de módulos, funciones y clases están en inglés. Las claves del do
 
 ## Probar el flujo
 
-Cloná el repositorio con `git clone https://github.com/benjamalegni/hilvan.git` y entrá con `cd hilvan`. Desde la raíz del proyecto, con Python 3.12 o 3.14 y SQLite con FTS5. La instalación limpia requiere acceso a PyPI. En la copia de trabajo se verificaron Python 3.14.10, LangGraph 0.2.74 y Streamlit 1.56.0. Las dependencias directas están en [requirements.txt](requirements.txt).
+Cloná el repositorio con `git clone https://github.com/benjamalegni/hilvan.git` y entrá con `cd hilvan`. Si recibiste el ZIP, descomprimilo y entrá en `tp-modulo-6/`. Ejecutá los comandos desde la raíz. El entorno de prueba usa Linux, Python 3.14.10 y SQLite con FTS5. En Python 3.14, pip puede necesitar un compilador de C y las cabeceras de Python para construir `zstandard`. La instalación inicial requiere acceso a PyPI. [Versiones de las bibliotecas](requirements.txt)
 
 ```sh
 python3 -m venv .venv
@@ -55,14 +55,18 @@ python -m pip install -r requirements.txt
 python -m core.assistant --demo
 ```
 
-La demo usa entradas estructuradas y funciona sin descargar un modelo. Para el chat libre, **Ollama** debe servir `qwen2.5:3b` en `127.0.0.1:11434`. Iniciá `ollama serve` si hace falta. Desde otra terminal, con el entorno activado, ejecutá lo siguiente.
+La demo carga los JSON, construye el índice en memoria y ejecuta cinco turnos preparados sin credenciales ni servicios externos. En el primero recomienda SAC-0388 y CAM-1102 por $253.400. En el último explica por qué el tope de $120.000 resulta insuficiente.
+
+Para el chat libre, **Ollama** debe servir `qwen2.5:3b` en `127.0.0.1:11434`. Iniciá `ollama serve` si hace falta. Desde otra terminal, con el entorno activado, ejecutá los siguientes comandos. En un clon nuevo, Streamlit guarda el historial en disco por defecto.
 
 ```sh
 ollama pull qwen2.5:3b
 streamlit run app.py --server.address 127.0.0.1
 ```
 
-Abrí [el probador](http://127.0.0.1:8501). También podés conversar en terminal con `python -m core.assistant --modelo qwen2.5:3b --sesion prueba`. Por CLI se ingresa un mensaje por línea. El modelo se ejecuta en la máquina local y no requiere clave de API.
+Abrí [el probador](http://127.0.0.1:8501). Para ver una conversación preparada con el modelo y la decisión de cada turno, ejecutá `python -m core.assistant --demo-chat`. Para escribir tus propios mensajes en la terminal, usá `python -m core.assistant --modelo qwen2.5:3b --sesion prueba`, un mensaje por línea.
+
+Si tu copia ya tiene un `.env` de Atlas, podés probar el historial en disco con `MONGODB_URI= streamlit run app.py --server.address 127.0.0.1`.
 
 | Prueba | Qué ingresar | Qué observar |
 |---|---|---|
@@ -89,7 +93,7 @@ flowchart TD
 
 1. **Identificar.** En chat, Qwen extrae un parche JSON con evento, estación, prendas propias, talle de saco, talle de camisa, presupuesto y color. Cuando ya hay contexto, el prompt de intención distingue los pedidos de alternativa. Si el mensaje sólo pide otra opción, el grafo conserva todas las restricciones. Los pedidos compuestos también pasan por la extracción de cambios. Python valida el parche, mantiene los campos omitidos y quita las condiciones canceladas explícitamente. En modo estructurado el parche lo aporta el usuario. Una pregunta dirigida resuelve el primer dato obligatorio faltante.
 2. **Recuperar.** Comprueba la cobertura de la ocasión y elige las guías de evento, estación y prenda propia por sus alias en SQLite. Busca fichas de saco y, cuando se pide, de camisa. Ordena por similitud con el pedido y guarda textos e identificadores en el estado. La ausencia de una guía necesaria o de fichas dispara una aclaración.
-3. **Verificar.** Consulta cada ID recuperado y el talle solicitado en las tablas SQLite `producto` y `stock`. Un saco requiere afinidad de ocasión y temporada de al menos 0,5, además del color solicitado. Para cada variante comprueba unidades positivas. Forma el producto cartesiano de sacos y camisas elegibles y compara la suma de precios con el presupuesto. Cuando el precio es el bloqueo informa el mínimo para el pedido completo. También distingue un talle ausente de uno agotado.
+3. **Verificar.** Consulta cada ID recuperado y el talle solicitado en las tablas SQLite `producto` y `stock`. Un saco requiere afinidad de ocasión y temporada de al menos 0,5. La preferencia o exclusión de color se aplica al saco del conjunto o a la única prenda solicitada. Para cada variante comprueba unidades positivas. Combina las categorías pedidas y compara la suma de precios con el presupuesto. Si se pide otra opción, calcula el mínimo entre las combinaciones aún no mostradas para ese pedido. También distingue un talle ausente de uno agotado.
 4. **Ordenar.** Calcula dos órdenes sobre exactamente las mismas combinaciones elegibles. En pedidos de alternativa, incluso si se amplía el presupuesto en el mismo turno, excluye los conjuntos vistos y prioriza cambiar de saco. Si sólo quedan variantes con el mismo saco, las ofrece antes de preguntar si se acepta cambiar alguna condición.
 5. **Presentar.** Devuelve por separado la prenda propia y los productos a comprar, con ID, talle, precio, stock, total, guías, fichas y aportes al puntaje. El texto comercial se construye con los valores verificados. Sólo registra el conjunto como visto después de una recomendación. Una aclaración conserva el contexto para el turno siguiente. Si el usuario responde «sí» al único mínimo propuesto, se aplica ese importe y se vuelve a verificar la compra.
 
@@ -123,6 +127,7 @@ Streamlit guarda cada turno completo con el mensaje, las preferencias, las combi
 La entrega dispone del clúster gratuito M0 `hilvan-memoria` en el proyecto `hilvan-modulo-6`. Para usar el clúster de la entrega desde otro equipo, solicitá al autor la URI por privado y la habilitación de la IP de salida.
 
 La app lee **`MONGODB_URI`** del entorno o del archivo `.env` en la raíz. Con una URI configurada usa MongoDB Atlas y escribe un documento por turno en `hilvan.turnos`. Un índice único en `(chat, numero)` impide que dos pestañas sobrescriban el mismo turno. Si Atlas falla, la app informa el problema. Con la variable vacía, usa el disco local en `.hilvan/chat/`. La recuperación de fichas y la verificación del inventario siguen usando SQLite.
+**Nota: dejo mi variable de entorno de MongoDB para que puedan probar con las mismas credenciales**
 
 **Para ejecutar con Atlas**
 
@@ -131,7 +136,9 @@ La app lee **`MONGODB_URI`** del entorno o del archivo `.env` en la raíz. Con u
 3. Iniciá Ollama y Streamlit como se indica en **Probar el flujo**. Con una instancia compartida, los profesores sólo necesitan el enlace a la aplicación. Para probar desde un clon con Atlas necesitan la URI por un canal privado y acceso de red al clúster.
 4. Probá el ejemplo «Casamiento de verano», guardá la URL y cerrá la pestaña. Volvé a la app, elegí el primer mensaje en **Chats anteriores** y escribí «Mostrame otra opción». También podés abrir la URL guardada. Deben reaparecer los mensajes y el nuevo conjunto debe respetar el talle y el presupuesto. En Atlas, Data Explorer mostrará dos documentos en `hilvan.turnos` con el mismo `chat` y los números 1 y 2.
 
-Se verificó el flujo con dos sesiones independientes de Streamlit contra el clúster Atlas y Qwen en Ollama. Al abrir la URL guardada se recuperó el primer turno con SAC-0388. Al pedir otra opción se guardó un segundo documento con SAC-0451 y las mismas preferencias.
+En la verificación de la entrega se usaron dos sesiones de Streamlit con Qwen y almacenamiento en disco. Al confirmar el nuevo tope se guardó la compra por $134.000. La segunda sesión recuperó los dos turnos tanto desde la URL como desde **Chats anteriores**.
+
+En una prueba anterior con Atlas también se verificó la persistencia entre dos sesiones. Al abrir la URL guardada se recuperó el primer turno con SAC-0388. Al pedir otra opción se guardó un segundo documento con SAC-0451 y las mismas preferencias.
 
 ## Compatibilidad, explicabilidad y cobertura
 
@@ -146,22 +153,26 @@ Al variar sólo el talle de saco, las cantidades de conjuntos viables para 46, 4
 ## Explicabilidad, cobertura por talle y drift
 
 - **Explicabilidad local.** Para que la persona pueda entender por qué se le recomienda un conjunto, la interfaz muestra cuánto aporta cada criterio al puntaje. En el ejemplo de la boda, dos conjuntos llevaban el mismo saco. La camisa de lino sumó 0,02 puntos por la estación y llevó su conjunto de 2,65 a 2,67, suficiente para pasar del segundo al primer puesto. [Comparación de los conjuntos](reports/comparison.json)
-- **Cobertura por talle.** Para saber si el catálogo ofrece opciones con la misma frecuencia en todos los talles, se repitieron los mismos 60 pedidos por talle, variando ocasión, estación y presupuesto. De los 360 pedidos, el talle 52 obtuvo una recomendación en 55 de sus 60 casos. En talle 54, los 60 terminaron en una aclaración por falta de ese talle. La brecha fue de 91,67 puntos porcentuales. Este resultado identifica un faltante del inventario simulado. [Resultados por talle](reports/coverage_drift.json)
-- **Drift del presupuesto.** Para detectar cambios en lo que los usuarios pueden gastar, se comparó una distribución de referencia con dos ventanas simuladas de 100 pedidos cada una. Se usó la distancia de Kolmogorov–Smirnov y se estimó el valor p con 999 permutaciones. Con un umbral de 0,05, el control quedó sin alerta (D = 0,13, p = 0,240) y la ventana con presupuestos menores activó la alerta (D = 0,78, p = 0,001). [Resultados del detector](reports/coverage_drift.json)
+- **Cobertura por talle.** Se cruzaron cinco ocasiones, cuatro estaciones y tres presupuestos, siempre con pantalón negro propio y camisa M. El tope bajo es el precio del conjunto más barato con stock en algún talle estudiado ($109.900 + $38.900 = $148.800). El intermedio es el presupuesto del pedido de demostración ($280.000). El alto alcanza el conjunto más caro con stock ($259.000 + $54.900 = $313.900). Los extremos se calculan antes de filtrar por ocasión. Se mantienen los seis talles pares de 46 a 56 para contar también los faltantes. Con los mismos 60 pedidos por talle, el 52 obtuvo 55 recomendaciones y el 54 ninguna. La brecha de 91,67 puntos porcentuales describe este catálogo. [Pedidos y resultados por talle](reports/coverage_drift.json)
+- **Drift del presupuesto.** Se simularon 100 importes por muestra en pasos de $10.000, con semilla 42. La referencia y el control se generaron entre $150.000 y $350.000. La ventana de cambio se desplazó a $80.000–$180.000. Se midió la distancia de Kolmogorov–Smirnov y se estimó el valor p con 999 permutaciones, contando los empates con la distancia observada. Con un umbral de 0,05, el control quedó sin alerta (D = 0,13, p = 0,249) y la ventana de presupuestos menores activó la alerta (D = 0,78, p = 0,001). [Resultados del detector](reports/coverage_drift.json)
 
 Para reproducir los experimentos de cobertura y drift, ejecutá `python -m benchmark.coverage_drift`. [Código del experimento](benchmark/coverage_drift.py)
 
 ## Evaluación y optimización del prompt
 
+Desde el entorno activado, estas pruebas funcionan con los datos incluidos en el repositorio.
+
 ```sh
-DEEPEVAL_TELEMETRY_OPT_OUT=YES python -m benchmark.validate --salida reports/evaluation_deepeval.json
+python -m unittest discover -v
 python -m benchmark.validate --motor python --salida reports/evaluation.json
-python -m benchmark.analyze
-python -m benchmark.validate_chat
-python -m benchmark.optimize --salida prompts/selected.json
+DEEPEVAL_TELEMETRY_OPT_OUT=YES python -m benchmark.validate --salida reports/evaluation_deepeval.json
+python -m benchmark.analyze > reports/comparison.json
+python -m benchmark.coverage_drift > reports/coverage_drift.json
 ```
 
-El primer comando crea un `LLMTestCase` por turno y aplica tres métricas personalizadas de **DeepEval**, con umbral 1. La variante Python ejecuta las mismas funciones. La rúbrica es determinista y usa el catálogo como oráculo independiente. Los últimos dos comandos usan Ollama con Qwen. La salida del benchmark es distinta de cero si falla un caso. [Integración DeepEval](benchmark/deep_eval.py) · [Documentación de métricas personalizadas](https://deepeval.com/docs/metrics-custom)
+Las 16 pruebas de regresión cubren cambios de stock y precio, fichas faltantes o renombradas, errores de interpretación, recuperación de una sesión de terminal y cálculo de los experimentos. [Catálogo y fuentes](benchmark/test_catalog_changes.py) · [Conversación y terminal](benchmark/test_interaction.py) · [Cobertura y drift](benchmark/test_experiments.py)
+
+El benchmark estructurado crea un `LLMTestCase` por turno cuando se usa **DeepEval**. Evalúa tres métricas binarias con umbral 1. La variante Python ejecuta la misma rúbrica sobre los mismos casos. El evaluador contrasta la salida con las expectativas anotadas y con los archivos de fuentes originales. Un caso fallido produce un código de salida distinto de cero. [Integración DeepEval](benchmark/deep_eval.py) · [Rúbrica](benchmark/rubric.py)
 
 | Dimensión | Qué se valida |
 |---|---|
@@ -169,7 +180,7 @@ El primer comando crea un `LLMTestCase` por turno y aplica tres métricas person
 | Fidelidad | Texto de las fuentes, prenda propia, IDs, talles, unidades, precios, total y aportes frente al JSON original. Para rechazos se comprueba la ausencia de compra y la causa esperada. |
 | Acción | Recomendar, preguntar, pedir un cambio o explicar falta de evidencia. Para las aclaraciones se verifica el campo, la mención de la restricción y la pregunta concreta. El estado acumulado se contrasta con los cambios esperados. |
 
-El grafo aprobó **16 de 16 casos y 28 de 28 turnos estructurados** con ambos motores. Cada informe registra la entrada, la expectativa, la salida, la evidencia y las tres métricas por turno. El comando de DeepEval desactiva la telemetría para ejecutar la rúbrica localmente. [Entradas y expectativas](benchmark/cases.py) · [Rúbrica](benchmark/rubric.py) · [Resultados con DeepEval](reports/evaluation_deepeval.json) · [Resultados con Python](reports/evaluation.json)
+El grafo aprobó **22 de 22 casos y 39 de 39 turnos estructurados** con ambos motores. Cada informe registra la entrada, la expectativa, la salida, la evidencia, el pedido acumulado esperado y observado y las tres métricas por turno. [Entradas y expectativas](benchmark/cases.py) · [Resultados con DeepEval](reports/evaluation_deepeval.json) · [Resultados con Python](reports/evaluation.json)
 
 | Caso | Resultado observado |
 |---|---|
@@ -184,10 +195,18 @@ El grafo aprobó **16 de 16 casos y 28 de 28 turnos estructurados** con ambos mo
 | Otra opción | Cambia de saco conservando presupuesto, talle y pantalón propio. |
 | Otra prenda propia | Con pantalón azul omite GUIA-12 y el aporte específico de pantalón negro. |
 
-La primera evaluación del chat encontró un error de memoria. Después de elegir el conjunto verde de $227.900, «¿Tenés otra alternativa?» hizo que el extractor cancelara la camisa y ofreciera sólo SAC-0451 por $189.000. El flujo ahora conserva el pedido completo cuando el clasificador detecta una alternativa y el mensaje contiene únicamente palabras para navegar entre opciones. Un mensaje que también nombra un color, un importe o un talle sigue pasando por el extractor. La repetición con Qwen en Ollama y las guías ampliadas incluyó una cena de trabajo en invierno y la inauguración de una biblioteca y aprobó **12 de 12 turnos en siete conversaciones**. En ese turno conservó la camisa y preguntó qué preferencia aceptaría cambiar el usuario. [Benchmark conversacional](benchmark/validate_chat.py) · [Salidas del chat con Qwen](reports/chat_evaluation.json)
+Con Ollama iniciado y el modelo descargado, este comando recorre conversaciones completas, comprueba el contexto después de cada mensaje y guarda tanto la transcripción como la evaluación.
+
+```sh
+python -m benchmark.validate_chat --salida reports/chat_evaluation.json
+```
+
+**Hallazgo conversacional.** En una evaluación previa, al escribir «Subo mi presupuesto a 134000 pesos», el extractor borró el importe y volvió a preguntarlo. Ahora una actualización inequívoca en pesos modifica únicamente el tope. En el segundo turno del caso de talle 56, el asistente conservó el pantalón negro, consultó otra vez el stock y recomendó SAC-0233 por $134.000. En el caso de la cena, «no llevo ropa propia» quedó registrado como una respuesta completa y la compra costó $150.900. En la primera conversación, el asistente mantuvo el pedido de saco y camisa al buscar otra opción. Preguntó antes de superar el presupuesto y explicó cuándo se agotaron las alternativas. Pasaron **21 de 21 turnos en once conversaciones** con Qwen en Ollama. [Entradas conversacionales](benchmark/validate_chat.py) · [Transcripción y métricas](reports/chat_evaluation.json)
 
 **Optimización genética del prompt.** El objetivo es reconocer cuándo excluir conjuntos ya vistos. Se evalúa el prompt con Qwen2.5 3B Instruct. Cada gen activa una instrucción breve. En tres generaciones, con semilla 42, se cruzan candidatos en la frontera de Pareto y se muta un gen. Se maximizan por separado aciertos en alternativas y en otros mensajes, y se minimiza longitud. La selección prioriza el peor de los dos conteos, luego el total y finalmente la brevedad. El conjunto de reserva se evalúa después de seleccionar. Es una variante genética multiobjetivo inspirada en GEPA, con mutaciones discretas en lugar de reflexión por LLM. [Optimizador](benchmark/optimize.py) · [Artículo de GEPA](https://arxiv.org/abs/2507.19457)
 
-Se evaluaron **10 prompts distintos** sobre ocho mensajes de desarrollo. El inicial acertó 5/8 y el seleccionado 8/8. En cuatro mensajes de reserva pasaron de 3/4 a 4/4. «Quiero ver el siguiente» cambió al diagnóstico correcto de alternativa. El chat carga el prompt seleccionado del artefacto que también registra generaciones, candidatos, modelo, backend, hash de pesos y predicciones de reserva. El conjunto es pequeño y los resultados dependen del modelo. [Prompt y observaciones](prompts/selected.json)
+En la calibración con llama.cpp se evaluaron **10 prompts distintos** sobre ocho mensajes de desarrollo. El inicial acertó 5/8 y el seleccionado 8/8. En cuatro mensajes de reserva pasaron de 3/4 a 4/4. «Quiero ver el siguiente» cambió al diagnóstico correcto de alternativa. El chat carga el prompt seleccionado del artefacto que también registra generaciones, candidatos, modelo, backend, hash de pesos y predicciones de reserva. El conjunto es pequeño y los resultados dependen del modelo. [Prompt y observaciones](prompts/selected.json)
+
+La repetición con Ollama probó ocho candidatos y seleccionó el mismo prompt. El ganador acertó los ocho ejemplos de desarrollo y los cuatro de reserva. Para repetirla y guardar la nueva calibración por separado, ejecutá `python -m benchmark.optimize --salida reports/prompt_ollama.json`. [Calibración con Ollama](reports/prompt_ollama.json)
 
 La calibración entregada se ejecutó en CPU con llama.cpp b9660 y los pesos GGUF locales de Qwen2.5. Como alternativa a Ollama, con `llama-cpp-python` instalado, la CLI, el optimizador y la evaluación conversacional admiten `--gguf RUTA_AL_MODELO`. Este modo usa ChatML y salida restringida. Distintas versiones del motor pueden alterar las extracciones. [Backend en proceso](core/local_model.py) · [Referencia de llama-cpp-python](https://llama-cpp-python.readthedocs.io/en/latest/api-reference/)

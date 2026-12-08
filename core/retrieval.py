@@ -2,7 +2,7 @@
 import math
 import re
 
-from .data import normalize
+from .data import normalize, requested_categories
 
 # Concepts group terms from the guides and card names.
 CONCEPTS = {
@@ -59,7 +59,7 @@ def occasion_guide(db, request, infer_style):
         return matches[0], None
     if not explicit and not matches:
         # A shared occasion name (e.g. boda) can require a time of day.
-        words = set(normalize(event).split())
+        words = set(re.findall(r"\w+", normalize(event))) - {"para", "un", "una", "el", "la", "mi", "de"}
         matches = [row for row in events if words and words <= set(row["alias"].split())]
     if not explicit and len({row["id"] for row in matches}) > 1:
         labels = ", ".join(dict.fromkeys(row["nombre"] for row in matches))
@@ -111,9 +111,9 @@ def search(db, request, infer_style=None):
     query = " ".join(request.get(key, "") for key in ("evento", "estacion", "propias", "color"))
     query += " " + " ".join(keywords)
     cards = []
-    for category in (["saco", "camisa"] if "camisa" in request else ["saco"]):
+    for category in requested_categories(request):
         vector = vectorize(query + " " + category)
-        rows = db.execute("SELECT id,texto FROM fichas WHERE fichas MATCH ?", (category,))
+        rows = db.execute("SELECT id,texto FROM fichas WHERE categoria MATCH ?", (category,))
         items = [dict(id=row["id"], texto=row["texto"], categoria=category,
                       similitud=round(cosine(vector, vectorize(row["texto"])), 6)) for row in rows]
         if not items:

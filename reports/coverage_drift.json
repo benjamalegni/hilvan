@@ -1,9 +1,9 @@
 {
   "cobertura": {
     "presupuestos": [
-      150000,
+      148800,
       280000,
-      350000
+      313900
     ],
     "ocasiones": [
       "casamiento de noche",
@@ -18,6 +18,8 @@
       "primavera",
       "otoño"
     ],
+    "prenda_propia": "pantalón negro",
+    "talle_camisa": "M",
     "por_talle": [
       {
         "talle": 46,
@@ -86,11 +88,13 @@
   "drift_simulado": {
     "variable": "presupuesto",
     "semilla": 42,
+    "permutaciones": 999,
+    "umbral": 0.05,
     "control": {
       "n_referencia": 100,
       "n_ventana": 100,
       "D": 0.13,
-      "p_permutacion": 0.24,
+      "p_permutacion": 0.249,
       "alerta": false
     },
     "ventana_menor_presupuesto": {
