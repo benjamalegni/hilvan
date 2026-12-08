@@ -1,141 +1,213 @@
-{
-  "casos": [
-    {
-      "caso": "típico",
-      "entrada": [
-        "P01",
-        "Control de presión",
-        2
-      ],
-      "esperado": {
-        "accion": "resumir",
-        "ids": [
-          "N01"
-        ],
-        "prediccion_inasistencia": true
-      },
-      "observado": {
-        "accion": "resumir",
-        "paciente": "P01",
-        "declarado": {
-          "motivo": "Control de presión",
-          "ausencias_previas": 2
+[
+  {
+    "caso": "Primer candidato agotado",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "M"
+      }
+    ],
+    "esperado": {
+      "accion": "recomendar",
+      "total": 253400,
+      "ids": [
+        "SAC-0388",
+        "CAM-1102"
+      ]
+    },
+    "observado": {
+      "accion": "recomendar",
+      "propias": "pantalón negro",
+      "total": 253400,
+      "catalogo": [
+        {
+          "id": "SAC-0388",
+          "nombre": "Saco tropical azul marino",
+          "precio": 198500,
+          "talle": "50",
+          "unidades": 3
         },
-        "prediccion_inasistencia": true,
-        "antecedentes": [
-          {
-            "id": "N01",
-            "paciente": "P01",
-            "fecha": "2026-02-02",
-            "texto": "Hipertensión. Solicitó control de presión por la mañana."
-          }
-        ],
-        "faltantes": [],
-        "observacion": "Antecedentes recuperados."
-      },
-      "aprobado": true
-    },
-    {
-      "caso": "dato faltante",
-      "entrada": [
-        "P01",
-        "Hipertensión",
-        null
+        {
+          "id": "CAM-1102",
+          "nombre": "Camisa lino-algodón blanca",
+          "precio": 54900,
+          "talle": "M",
+          "unidades": 12
+        }
       ],
-      "esperado": {
-        "accion": "pedir_datos",
-        "faltantes": [
-          "ausencias_previas"
-        ]
-      },
-      "observado": {
-        "accion": "pedir_datos",
-        "faltantes": [
-          "ausencias_previas"
-        ]
-      },
-      "aprobado": true
-    },
-    {
-      "caso": "sin evidencia",
-      "entrada": [
-        "P01",
-        "Cefalea",
-        0
-      ],
-      "esperado": {
-        "accion": "resumir",
-        "ids": [],
-        "prediccion_inasistencia": false,
-        "observacion": "Sin antecedentes pertinentes en el corpus."
-      },
-      "observado": {
-        "accion": "resumir",
-        "paciente": "P01",
-        "declarado": {
-          "motivo": "Cefalea",
-          "ausencias_previas": 0
+      "criterio": "Afinidad con boda nocturna y verano y con el pantalón negro declarado.",
+      "guias": [
+        {
+          "id": "GUIA-12",
+          "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
         },
-        "prediccion_inasistencia": false,
-        "antecedentes": [],
-        "faltantes": [],
-        "observacion": "Sin antecedentes pertinentes en el corpus."
-      },
-      "aprobado": true
-    },
-    {
-      "caso": "dato inválido",
-      "entrada": [
-        "P02",
-        "Hipertensión",
-        -1
-      ],
-      "esperado": {
-        "accion": "corregir_dato"
-      },
-      "observado": {
-        "accion": "corregir_dato",
-        "detalle": "Ingresá un entero mayor o igual a cero para las ausencias previas."
-      },
-      "aprobado": true
-    },
-    {
-      "caso": "aislamiento",
-      "entrada": [
-        "P02",
-        "Control de presión",
-        1
-      ],
-      "esperado": {
-        "accion": "resumir",
-        "ids": [
-          "N03"
-        ],
-        "prediccion_inasistencia": false
-      },
-      "observado": {
-        "accion": "resumir",
-        "paciente": "P02",
-        "declarado": {
-          "motivo": "Control de presión",
-          "ausencias_previas": 1
+        {
+          "id": "GUIA-07",
+          "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
         },
-        "prediccion_inasistencia": false,
-        "antecedentes": [
-          {
-            "id": "N03",
-            "paciente": "P02",
-            "fecha": "2026-04-04",
-            "texto": "Hipertensión. Prefiere realizar el control de presión por la tarde."
-          }
-        ],
-        "faltantes": [],
-        "observacion": "Antecedentes recuperados."
+        {
+          "id": "GUIA-03",
+          "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+        }
+      ]
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Falta talle",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": null,
+        "presupuesto": 280000,
+        "camisa": "M"
+      }
+    ],
+    "esperado": {
+      "accion": "preguntar",
+      "campo": "talle"
+    },
+    "observado": {
+      "accion": "preguntar",
+      "campo": "talle"
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Fuera del corpus",
+    "entradas": [
+      {
+        "evento": "excursión de montaña",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "M"
+      }
+    ],
+    "esperado": {
+      "accion": "sin evidencia"
+    },
+    "observado": {
+      "accion": "sin evidencia",
+      "detalle": "Las guías cubren bodas de noche en verano."
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Presupuesto insuficiente",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 56,
+        "presupuesto": 120000,
+        "camisa": null
+      }
+    ],
+    "esperado": {
+      "accion": "aclarar",
+      "minimo": 134000
+    },
+    "observado": {
+      "accion": "aclarar",
+      "minimo": 134000,
+      "detalle": "El presupuesto no alcanza. ¿Podés subirlo a $134000?"
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Cambio de color y presupuesto",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "M"
       },
-      "aprobado": true
-    }
-  ],
-  "umbral": 2,
-  "n_evaluacion": 4,
-  "exactitud": 0.75
-}
+      {
+        "color": "verde"
+      },
+      {
+        "presupuesto": 230000
+      }
+    ],
+    "esperado": {
+      "accion": "recomendar",
+      "total": 227900,
+      "ids": [
+        "SAC-0451",
+        "CAM-1150"
+      ]
+    },
+    "observado": {
+      "accion": "recomendar",
+      "propias": "pantalón negro",
+      "total": 227900,
+      "catalogo": [
+        {
+          "id": "SAC-0451",
+          "nombre": "Saco mezcla lino verde botella",
+          "precio": 189000,
+          "talle": "50",
+          "unidades": 2
+        },
+        {
+          "id": "CAM-1150",
+          "nombre": "Camisa algodón blanca",
+          "precio": 38900,
+          "talle": "M",
+          "unidades": 7
+        }
+      ],
+      "criterio": "Afinidad con boda nocturna y verano y con el pantalón negro declarado.",
+      "guias": [
+        {
+          "id": "GUIA-12",
+          "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+        },
+        {
+          "id": "GUIA-07",
+          "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+        },
+        {
+          "id": "GUIA-03",
+          "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+        }
+      ]
+    },
+    "aprobado": true
+  },
+  {
+    "caso": "Sin stock de camisa",
+    "entradas": [
+      {
+        "evento": "casamiento de noche",
+        "estacion": "verano",
+        "propias": "pantalón negro",
+        "talle": 50,
+        "presupuesto": 280000,
+        "camisa": "XL"
+      }
+    ],
+    "esperado": {
+      "accion": "aclarar",
+      "campo": "camisa"
+    },
+    "observado": {
+      "accion": "aclarar",
+      "campo": "camisa",
+      "detalle": "No hay camisas en talle XL. ¿Querés usar una propia o probar otro talle de camisa?"
+    },
+    "aprobado": true
+  }
+]
