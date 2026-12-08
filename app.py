@@ -36,6 +36,7 @@ uri = os.environ.get("MONGODB_URI", dotenv_values(Path(__file__).with_name(".env
 try:
     memory = open_memory(uri)
     history = memory.read(chat)
+    conversations = memory.conversations()
 except (PyMongoError, ValueError, OSError):
     st.error("No se pudo abrir la memoria del chat. Revisá la configuración y volvé a cargar la página.")
     st.stop()
@@ -106,15 +107,26 @@ def render_response(result):
 st.title("Probador Hilván")
 st.write("Armá tu conjunto con prendas del catálogo y ropa que ya tenés.")
 with st.sidebar:
+    if st.button("Nueva conversación", disabled=not history):
+        new_conversation()
+        st.rerun()
+    with st.expander("Chats anteriores", expanded=True):
+        st.caption("Historial compartido de la demo. Cualquier visitante puede abrir y continuar estos chats.")
+        if conversations:
+            for item in conversations:
+                title = " ".join(item["titulo"].split())
+                label = title if len(title) <= 60 else title[:57] + "…"
+                if st.button(label, key=f"abrir_{item['chat']}", disabled=item["chat"] == chat,
+                             help=f"{item['turnos']} turno(s) · {title}", width="stretch"):
+                    st.query_params["chat"] = item["chat"]
+                    st.rerun()
+        else:
+            st.caption("Los chats aparecen al guardar el primer turno.")
     st.header("Tu pedido")
     for key, value in request.items():
         st.text(f"{key.capitalize()} · {format_price(value) if key == 'presupuesto' else value}")
     if not request:
         st.caption("Tus preferencias aparecen al empezar la conversación.")
-    st.caption("Guardá la dirección de esta página para retomar la conversación.")
-    if st.button("Nueva conversación", disabled=not history):
-        new_conversation()
-        st.rerun()
 
 message = None
 if not history:

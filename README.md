@@ -6,6 +6,23 @@ Trabajo práctico de Aplicaciones con agentes, LLMs y RAG · Módulo 6
 
 Asistente conversacional en español para quien busca un saco y, opcionalmente, una camisa para una ocasión que describe con sus propias palabras, en cualquiera de las cuatro estaciones. Combina ropa propia con prendas del catálogo de demostración. Informa cuánto costaría la compra en pesos argentinos y qué guía, ficha y fila de inventario respaldan la elección. Si falta información o el conjunto excede el presupuesto, termina el turno con una pregunta.
 
+## Informe breve y evidencias
+
+**Problema y usuarios.** Una persona que prepara un conjunto para una ocasión necesita saber qué combina con su ropa y qué puede comprar en su talle y presupuesto. Hilván conserva el pedido entre turnos y permite verificar cada compra propuesta por ID, precio y unidades disponibles.
+
+**Alcance y fuentes.** El prototipo combina ropa propia con ocho sacos y dos camisas de un inventario simulado en pesos argentinos. Trece guías editoriales respaldan la ocasión, la estación y la combinación. Las ocasiones se describen libremente. Si faltan datos o el catálogo resulta insuficiente, el asistente pide una aclaración. [Inventario](data/catalog.json) · [Guías](data/sources.json)
+
+**Decisiones.** LangGraph decide cuándo preguntar, recuperar, verificar u ordenar. Qwen interpreta lenguaje libre. SQLite contrasta los candidatos con el inventario antes de calcular los dos rankings. Atlas guarda el historial para retomar un pedido desde Streamlit. La prueba con dos sesiones recuperó las preferencias y ofreció SAC-0451 después de SAC-0388. [Diagrama y pasos del flujo](#qué-hace-cada-paso-de-langgraph) · [Prueba de persistencia](#memoria-del-chat-para-la-cátedra)
+
+| Evaluación | Resultado observado | Archivos para reproducirla |
+|---|---|---|
+| Restricciones, fuentes y decisiones | 16 casos, 28 turnos aprobados. Un pedido viable costó $253.400. Otro requirió subir el presupuesto a $134.000. También se probaron datos faltantes, falta de evidencia, agotados y cambios de preferencia. | [Casos](benchmark/cases.py) · [Rúbrica](benchmark/rubric.py) · [Resultados por turno](reports/evaluation_deepeval.json) |
+| Conversación con Qwen | 12 turnos aprobados en siete conversaciones. Al pedir otra opción se conservó la camisa y se preguntó qué cambiar al agotarse los conjuntos viables. | [Prueba](benchmark/validate_chat.py) · [Mensajes y salidas](reports/chat_evaluation.json) |
+| Compatibilidad y explicación | En la boda de verano, el bono de lino de 0,02 hizo subir la camisa CAM-1102 del segundo al primer puesto entre los conjuntos viables. | [Análisis](benchmark/analyze.py) · [Comparación](reports/comparison.json) |
+| Cobertura y drift | De 60 pedidos por talle, hubo 55 recomendaciones en 52 y ninguna en 54. El detector alertó en la ventana simulada de presupuestos menores y el control quedó sin alerta. | [Experimento](benchmark/class4.py) · [Mediciones](reports/class4.json) |
+
+**Limitaciones.** El inventario es una foto de demostración y no permite reservar stock. Los puntajes reflejan criterios editoriales. El análisis por talle mide cobertura del catálogo. Evaluar fairness demográfica requeriría datos de usuarios y decisiones reales. Las ventanas de drift son sintéticas y el chat libre depende del modelo local. [Comandos de validación](#evaluación-y-optimización-del-prompt)
+
 ## Estructura
 
 ```text
@@ -101,7 +118,7 @@ Con una clave nueva, los sacos observados son SAC-0388 y SAC-0451. Otra clave em
 
 ## Memoria del chat para la cátedra
 
-Streamlit guarda cada turno completo con el mensaje, las preferencias, las combinaciones vistas y la respuesta. La URL contiene un identificador aleatorio en `?chat=...`. Guardala para volver al mismo chat tras cerrar la pestaña o reiniciar la aplicación. Quien tenga ese enlace puede consultar y continuar esa conversación. **Nueva conversación** genera otro enlace.
+Streamlit guarda cada turno completo con el mensaje, las preferencias, las combinaciones vistas y la respuesta. La URL contiene un identificador aleatorio en `?chat=...`. Guardala para volver al mismo chat tras cerrar la pestaña o reiniciar la aplicación. En la barra lateral, **Chats anteriores** muestra el historial compartido de esta instancia, incluidos los chats guardados antes de incorporar el panel. Cualquier visitante puede abrir y continuar una conversación. El título se toma del primer mensaje y los chats con actividad reciente aparecen primero. Para la demo, usá datos ficticios. **Nueva conversación** genera otro enlace.
 
 La entrega dispone del clúster gratuito M0 `hilvan-memoria` en el proyecto `hilvan-modulo-6`. Para usar el clúster de la entrega desde otro equipo, solicitá al autor la URI por privado y la habilitación de la IP de salida.
 
@@ -112,7 +129,7 @@ La app lee **`MONGODB_URI`** del entorno o del archivo `.env` en la raíz. Con u
 1. Para desplegar una instancia propia, el responsable crea un clúster gratuito M0, configura un usuario de base con rol `readWrite` sobre `hilvan` y permite la IP de salida del servidor Streamlit. En una ejecución local, esa IP es la del equipo que ejecuta la app. [Configuración de Atlas](https://www.mongodb.com/docs/atlas/cli/current/atlas-cli-quickstart/)
 2. Desde **Connect → Drivers**, copia la URI completa con usuario y contraseña. Para una prueba local, ejecutá `cp .env.example .env` en un clon nuevo y completá `MONGODB_URI` dentro de `.env`. Para un servidor compartido, configurá esa variable en el entorno del servidor. El archivo de ejemplo es público y `.env` está excluido de Git. [Plantilla](.env.example)
 3. Iniciá Ollama y Streamlit como se indica en **Probar el flujo**. Con una instancia compartida, los profesores sólo necesitan el enlace a la aplicación. Para probar desde un clon con Atlas necesitan la URI por un canal privado y acceso de red al clúster.
-4. Probá el ejemplo «Casamiento de verano», guardá la URL y cerrá la pestaña. Abrí esa misma URL y escribí «Mostrame otra opción». Deben reaparecer los mensajes y el nuevo conjunto debe respetar el talle y el presupuesto. En Atlas, Data Explorer mostrará dos documentos en `hilvan.turnos` con el mismo `chat` y los números 1 y 2.
+4. Probá el ejemplo «Casamiento de verano», guardá la URL y cerrá la pestaña. Volvé a la app, elegí el primer mensaje en **Chats anteriores** y escribí «Mostrame otra opción». También podés abrir la URL guardada. Deben reaparecer los mensajes y el nuevo conjunto debe respetar el talle y el presupuesto. En Atlas, Data Explorer mostrará dos documentos en `hilvan.turnos` con el mismo `chat` y los números 1 y 2.
 
 Se verificó el flujo con dos sesiones independientes de Streamlit contra el clúster Atlas y Qwen en Ollama. Al abrir la URL guardada se recuperó el primer turno con SAC-0388. Al pedir otra opción se guardó un segundo documento con SAC-0451 y las mismas preferencias.
 
