@@ -1,0 +1,104 @@
+{
+  "cobertura": {
+    "presupuestos": [
+      150000,
+      280000,
+      350000
+    ],
+    "ocasiones": [
+      "casamiento de noche",
+      "casamiento de día",
+      "cumpleaños",
+      "cena de trabajo",
+      "graduación"
+    ],
+    "estaciones": [
+      "verano",
+      "invierno",
+      "primavera",
+      "otoño"
+    ],
+    "por_talle": [
+      {
+        "talle": 46,
+        "casos": 60,
+        "recomendaciones": 45,
+        "tasa": 0.75,
+        "resultados": {
+          "recomendar": 45,
+          "talle": 15
+        }
+      },
+      {
+        "talle": 48,
+        "casos": 60,
+        "recomendaciones": 48,
+        "tasa": 0.8,
+        "resultados": {
+          "recomendar": 48,
+          "presupuesto": 6,
+          "talle": 6
+        }
+      },
+      {
+        "talle": 50,
+        "casos": 60,
+        "recomendaciones": 48,
+        "tasa": 0.8,
+        "resultados": {
+          "recomendar": 48,
+          "presupuesto": 6,
+          "talle": 6
+        }
+      },
+      {
+        "talle": 52,
+        "casos": 60,
+        "recomendaciones": 55,
+        "tasa": 0.9166666666666666,
+        "resultados": {
+          "recomendar": 55,
+          "presupuesto": 5
+        }
+      },
+      {
+        "talle": 54,
+        "casos": 60,
+        "recomendaciones": 0,
+        "tasa": 0.0,
+        "resultados": {
+          "talle": 60
+        }
+      },
+      {
+        "talle": 56,
+        "casos": 60,
+        "recomendaciones": 40,
+        "tasa": 0.6666666666666666,
+        "resultados": {
+          "presupuesto": 20,
+          "recomendar": 40
+        }
+      }
+    ],
+    "brecha_puntos_porcentuales": 91.67
+  },
+  "drift_simulado": {
+    "variable": "presupuesto",
+    "semilla": 42,
+    "control": {
+      "n_referencia": 100,
+      "n_ventana": 100,
+      "D": 0.13,
+      "p_permutacion": 0.24,
+      "alerta": false
+    },
+    "ventana_menor_presupuesto": {
+      "n_referencia": 100,
+      "n_ventana": 100,
+      "D": 0.78,
+      "p_permutacion": 0.001,
+      "alerta": true
+    }
+  }
+}

@@ -1,6 +1,13 @@
 [
   {
-    "talle": 46,
+    "pedido": {
+      "evento": "casamiento de noche",
+      "estacion": "verano",
+      "propias": "pantalón negro",
+      "talle": 46,
+      "presupuesto": 280000,
+      "camisa": "M"
+    },
     "accion": "recomendar",
     "viables": 4,
     "primero_semantico": [
@@ -20,7 +27,14 @@
     }
   },
   {
-    "talle": 48,
+    "pedido": {
+      "evento": "casamiento de noche",
+      "estacion": "verano",
+      "propias": "pantalón negro",
+      "talle": 48,
+      "presupuesto": 280000,
+      "camisa": "M"
+    },
     "accion": "recomendar",
     "viables": 8,
     "primero_semantico": [
@@ -40,7 +54,14 @@
     }
   },
   {
-    "talle": 50,
+    "pedido": {
+      "evento": "casamiento de noche",
+      "estacion": "verano",
+      "propias": "pantalón negro",
+      "talle": 50,
+      "presupuesto": 280000,
+      "camisa": "M"
+    },
     "accion": "recomendar",
     "viables": 6,
     "primero_semantico": [
@@ -60,7 +81,14 @@
     }
   },
   {
-    "talle": 52,
+    "pedido": {
+      "evento": "casamiento de noche",
+      "estacion": "verano",
+      "propias": "pantalón negro",
+      "talle": 52,
+      "presupuesto": 280000,
+      "camisa": "M"
+    },
     "accion": "recomendar",
     "viables": 10,
     "primero_semantico": [
@@ -80,7 +108,14 @@
     }
   },
   {
-    "talle": 54,
+    "pedido": {
+      "evento": "casamiento de noche",
+      "estacion": "verano",
+      "propias": "pantalón negro",
+      "talle": 54,
+      "presupuesto": 280000,
+      "camisa": "M"
+    },
     "accion": "aclarar",
     "viables": 0,
     "primero_semantico": null,
@@ -89,7 +124,14 @@
     "aportes": null
   },
   {
-    "talle": 56,
+    "pedido": {
+      "evento": "casamiento de noche",
+      "estacion": "verano",
+      "propias": "pantalón negro",
+      "talle": 56,
+      "presupuesto": 280000,
+      "camisa": "M"
+    },
     "accion": "recomendar",
     "viables": 4,
     "primero_semantico": [
@@ -106,6 +148,110 @@
       "temporada": 1.0,
       "combina": 0.8,
       "camisa_lino": 0.02
+    }
+  },
+  {
+    "pedido": {
+      "evento": "cumpleaños",
+      "estacion": "primavera",
+      "propias": "ninguna",
+      "talle": 50,
+      "presupuesto": 350000,
+      "camisa": "M"
+    },
+    "accion": "recomendar",
+    "viables": 8,
+    "primero_semantico": [
+      "SAC-0512",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0512",
+      "CAM-1150"
+    ],
+    "posicion_previa": 1,
+    "aportes": {
+      "ocasion": 0.95,
+      "temporada": 1.0,
+      "camisa_lino": 0
+    }
+  },
+  {
+    "pedido": {
+      "evento": "boda de día",
+      "estacion": "verano",
+      "propias": "ninguna",
+      "talle": 50,
+      "presupuesto": 350000,
+      "camisa": "M"
+    },
+    "accion": "recomendar",
+    "viables": 6,
+    "primero_semantico": [
+      "SAC-0512",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0512",
+      "CAM-1102"
+    ],
+    "posicion_previa": 2,
+    "aportes": {
+      "ocasion": 0.98,
+      "temporada": 1.0,
+      "camisa_lino": 0.02
+    }
+  },
+  {
+    "pedido": {
+      "evento": "cena de trabajo",
+      "estacion": "invierno",
+      "propias": "ninguna",
+      "talle": 52,
+      "presupuesto": 350000,
+      "camisa": "M"
+    },
+    "accion": "recomendar",
+    "viables": 2,
+    "primero_semantico": [
+      "SAC-0187",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0187",
+      "CAM-1150"
+    ],
+    "posicion_previa": 1,
+    "aportes": {
+      "ocasion": 0.95,
+      "temporada": 1.0,
+      "camisa_lino": 0
+    }
+  },
+  {
+    "pedido": {
+      "evento": "graduación",
+      "estacion": "otoño",
+      "propias": "ninguna",
+      "talle": 50,
+      "presupuesto": 350000,
+      "camisa": "M"
+    },
+    "accion": "recomendar",
+    "viables": 8,
+    "primero_semantico": [
+      "SAC-0451",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0602",
+      "CAM-1150"
+    ],
+    "posicion_previa": 5,
+    "aportes": {
+      "ocasion": 0.98,
+      "temporada": 0.9,
+      "camisa_lino": 0
     }
   }
 ]

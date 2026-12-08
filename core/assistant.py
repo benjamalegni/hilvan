@@ -12,7 +12,7 @@ from .data import INITIAL_REQUEST, open_catalog, update_request
 from .interpreter import MODEL, interpret
 from .memory import session
 from .ranking import rank_options, verify_availability
-from .retrieval import has_black_pants, search
+from .retrieval import search
 
 QUESTIONS = {
     "evento": "¿A qué evento vas y en qué momento del día?",
@@ -35,7 +35,7 @@ class Turn(TypedDict, total=False):
     ranking: dict
     salida: dict
 
-
+# punto nro 1:  Identificar preferencias y restricciones
 def identify(turn: Turn, config: RunnableConfig):
     if "mensaje" in turn:
         changes = interpret(config["configurable"]["model"], turn["pedido"], turn["mensaje"], turn.get("anterior"))
@@ -48,12 +48,12 @@ def identify(turn: Turn, config: RunnableConfig):
     if type(alternative) is not bool:
         raise ValueError("La intención de alternativa debe ser booleana.")
     request = update_request(turn["pedido"], fields)
-    seen = turn["vistos"] if request == turn["pedido"] else []
+    seen = turn["vistos"] if alternative or request == turn["pedido"] else []
     missing = next((key for key in QUESTIONS if key not in request), None)
     output = dict(accion="preguntar", campo=missing, detalle=QUESTIONS[missing]) if missing else {}
     return dict(pedido=request, vistos=seen, alternativa=alternative, cambios=changes, salida=output)
 
-
+# punto nro 2: Recuperar candidatos con RAG
 def retrieve(turn: Turn, config: RunnableConfig):
     evidence, problem = search(config["configurable"]["db"], turn["pedido"])
     return dict(evidencia=evidence, salida=problem or {})
@@ -78,11 +78,12 @@ def present(turn: Turn):
     items = next(option for option in turn["opciones"] if [item["id"] for item in option] == best["ids"])
     fields = ("id", "nombre", "precio", "talle", "unidades")
     products = [{key: item[key] for key in fields} for item in items]
-    criterion = f"Para la boda de noche en verano, el saco suma {best['aportes']['ocasion']:.2f} por ocasión y {best['aportes']['temporada']:.2f} por estación."
-    if has_black_pants(request):
-        criterion += f" Combinar con tu pantalón negro aporta {best['aportes']['combina']:.2f}."
+    criterion = f"Para tu {request['evento']} en {request['estacion']}, el saco suma {best['aportes']['ocasion']:.2f} por ocasión y {best['aportes']['temporada']:.2f} por estación."
+    if "combina" in best["aportes"]:
+        own = next(g["nombre"] for g in evidence["guias"] if g["campo"] == "propias")
+        criterion += f" Combinar con {own} aporta {best['aportes']['combina']:.2f}."
     if best["aportes"].get("camisa_lino"):
-        criterion += " La camisa de lino suma 0.02."
+        criterion += f" La camisa de lino suma {best['aportes']['camisa_lino']:.2f}."
     if request.get("color"):
         criterion += f" El saco cumple tu preferencia de color ({request['color']})."
     output = dict(accion="recomendar", propias=request["propias"], catalogo=products,

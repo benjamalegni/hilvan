@@ -2,19 +2,24 @@
 from itertools import product
 
 from .data import normalize
-from .retrieval import has_black_pants
 
 
 def verify_availability(db, request, evidence, exclude):
     categories = {"saco": [], "camisa": []}
+    sources = {guide["campo"]: guide["id"] for guide in evidence["guias"]}
     for card in evidence["fichas"]:
         category = card["categoria"]
         size = str(request["talle"] if category == "saco" else request["camisa"]).strip().upper()
         row = db.execute("""
-            SELECT p.*, s.talle, s.unidades FROM producto p
+            SELECT p.*, s.talle, s.unidades, e.valor AS ocasion, t.valor AS temporada,
+                   o.valor AS combina, g.bono_lino FROM producto p
+            LEFT JOIN afinidad e ON e.producto=p.id AND e.id=?
+            LEFT JOIN afinidad t ON t.producto=p.id AND t.id=?
+            LEFT JOIN afinidad o ON o.producto=p.id AND o.id=?
+            JOIN guia g ON g.id=?
             LEFT JOIN stock s ON s.id=p.id AND s.talle=? WHERE p.id=?
-        """, (size, card["id"])).fetchone()
-        if row and (category == "camisa" or min(row["ocasion"], row["temporada"]) >= .5):
+        """, (sources["evento"], sources["estacion"], sources.get("propias"), sources["estacion"], size, card["id"])).fetchone()
+        if row and (category == "camisa" or min(row["ocasion"] or 0, row["temporada"] or 0) >= .5):
             categories[category].append(dict(row) | {"similitud": card["similitud"]})
 
     for category, rows in categories.items():
@@ -70,10 +75,10 @@ def rank_options(options, request):
     for items in options:
         jacket = items[0]
         contributions = {key: jacket[key] for key in ("ocasion", "temporada")}
-        if has_black_pants(request):
+        if jacket["combina"] is not None:
             contributions["combina"] = jacket["combina"]
         if len(items) == 2:
-            contributions["camisa_lino"] = .02 if "lino" in items[1]["nombre"].lower() else 0
+            contributions["camisa_lino"] = jacket["bono_lino"] if "lino" in items[1]["nombre"].lower() else 0
         rows.append(dict(ids=[item["id"] for item in items], aportes=contributions,
                          puntaje=round(sum(contributions.values()), 4),
                          similitud=round(sum(item["similitud"] for item in items)/len(items), 6)))

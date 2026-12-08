@@ -2,3 +2,5 @@ streamlit==1.56.0
 langgraph==0.2.74
 langchain-core==0.3.37
 deepeval==3.7.5
+pymongo==4.20.2
+python-dotenv==1.2.4

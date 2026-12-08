@@ -1,0 +1,215 @@
+[
+  {
+    "id": "GUIA-07",
+    "campo": "evento",
+    "nombre": "casamiento de noche",
+    "coincidencias": [
+      "boda noche",
+      "casamiento noche",
+      "boda nocturna",
+      "casamiento nocturno"
+    ],
+    "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+    "afinidades": {
+      "SAC-0417": 0.95,
+      "SAC-0390": 0.35,
+      "SAC-0388": 0.9,
+      "SAC-0233": 0.85,
+      "SAC-0451": 0.8,
+      "SAC-0512": 0.55,
+      "SAC-0602": 0.85,
+      "SAC-0187": 0.8
+    }
+  },
+  {
+    "id": "GUIA-08",
+    "campo": "evento",
+    "nombre": "casamiento de día",
+    "coincidencias": [
+      "boda día",
+      "casamiento día",
+      "boda tarde",
+      "casamiento tarde",
+      "boda civil",
+      "casamiento civil"
+    ],
+    "texto": "Para bodas de día, el azul y el beige admiten camisas claras. Reservar el blanco integral para los protagonistas.",
+    "afinidades": {
+      "SAC-0417": 0.85,
+      "SAC-0390": 0.35,
+      "SAC-0388": 0.85,
+      "SAC-0233": 0.65,
+      "SAC-0451": 0.7,
+      "SAC-0512": 0.98,
+      "SAC-0602": 0.3,
+      "SAC-0187": 0.65
+    },
+    "terminos_busqueda": "azul beige"
+  },
+  {
+    "id": "GUIA-09",
+    "campo": "evento",
+    "nombre": "cumpleaños",
+    "coincidencias": [
+      "cumpleaños",
+      "cumple"
+    ],
+    "texto": "En cumpleaños se admiten sacos relajados de algodón o lino blanco. Para una fiesta en clima frío, el terciopelo aporta textura.",
+    "afinidades": {
+      "SAC-0417": 0.75,
+      "SAC-0390": 0.98,
+      "SAC-0388": 0.65,
+      "SAC-0233": 0.6,
+      "SAC-0451": 0.8,
+      "SAC-0512": 0.95,
+      "SAC-0602": 0.9,
+      "SAC-0187": 0.65
+    },
+    "terminos_busqueda": "algodón blanco beige"
+  },
+  {
+    "id": "GUIA-10",
+    "campo": "evento",
+    "nombre": "cena de trabajo",
+    "coincidencias": [
+      "cena trabajo",
+      "cena laboral",
+      "cena empresa"
+    ],
+    "texto": "Para una cena de trabajo, preferir azul marino o gris y una camisa sobria. La lana oscura funciona bien cuando refresca.",
+    "afinidades": {
+      "SAC-0417": 0.8,
+      "SAC-0390": 0.45,
+      "SAC-0388": 0.98,
+      "SAC-0233": 0.85,
+      "SAC-0451": 0.6,
+      "SAC-0512": 0.55,
+      "SAC-0602": 0.45,
+      "SAC-0187": 0.95
+    },
+    "terminos_busqueda": "gris marino lana"
+  },
+  {
+    "id": "GUIA-11",
+    "campo": "evento",
+    "nombre": "graduación",
+    "coincidencias": [
+      "graduación",
+      "colación",
+      "egreso"
+    ],
+    "texto": "Para una graduación se sugieren sacos de tonos profundos. El verde botella y el bordó dan contraste con una camisa clara.",
+    "afinidades": {
+      "SAC-0417": 0.78,
+      "SAC-0390": 0.4,
+      "SAC-0388": 0.8,
+      "SAC-0233": 0.7,
+      "SAC-0451": 0.99,
+      "SAC-0512": 0.55,
+      "SAC-0602": 0.98,
+      "SAC-0187": 0.8
+    },
+    "terminos_busqueda": "botella bordó"
+  },
+  {
+    "id": "GUIA-03",
+    "campo": "estacion",
+    "nombre": "verano",
+    "coincidencias": [
+      "verano",
+      "estival"
+    ],
+    "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+    "afinidades": {
+      "SAC-0417": 1,
+      "SAC-0390": 1,
+      "SAC-0388": 0.9,
+      "SAC-0233": 1,
+      "SAC-0451": 0.95,
+      "SAC-0512": 1,
+      "SAC-0602": 0.2,
+      "SAC-0187": 0.15
+    },
+    "bono_camisa_lino": 0.02
+  },
+  {
+    "id": "GUIA-04",
+    "campo": "estacion",
+    "nombre": "invierno",
+    "coincidencias": [
+      "invierno",
+      "invernal"
+    ],
+    "texto": "En invierno, elegir lana o terciopelo por su abrigo. Una camisa de algodón puede usarse debajo.",
+    "afinidades": {
+      "SAC-0417": 0.25,
+      "SAC-0390": 0.2,
+      "SAC-0388": 0.3,
+      "SAC-0233": 0.25,
+      "SAC-0451": 0.35,
+      "SAC-0512": 0.4,
+      "SAC-0602": 0.98,
+      "SAC-0187": 1
+    }
+  },
+  {
+    "id": "GUIA-05",
+    "campo": "estacion",
+    "nombre": "primavera",
+    "coincidencias": [
+      "primavera",
+      "primaveral"
+    ],
+    "texto": "En primavera se recomiendan algodón, lino y mezclas de peso medio.",
+    "afinidades": {
+      "SAC-0417": 0.85,
+      "SAC-0390": 0.9,
+      "SAC-0388": 0.88,
+      "SAC-0233": 0.85,
+      "SAC-0451": 0.95,
+      "SAC-0512": 1,
+      "SAC-0602": 0.4,
+      "SAC-0187": 0.45
+    }
+  },
+  {
+    "id": "GUIA-06",
+    "campo": "estacion",
+    "nombre": "otoño",
+    "coincidencias": [
+      "otoño",
+      "otoñal"
+    ],
+    "texto": "En otoño funcionan la lana y el terciopelo. En días templados también se puede elegir algodón o tejido tropical.",
+    "afinidades": {
+      "SAC-0417": 0.4,
+      "SAC-0390": 0.4,
+      "SAC-0388": 0.65,
+      "SAC-0233": 0.45,
+      "SAC-0451": 0.55,
+      "SAC-0512": 0.7,
+      "SAC-0602": 0.9,
+      "SAC-0187": 0.95
+    }
+  },
+  {
+    "id": "GUIA-12",
+    "campo": "propias",
+    "nombre": "pantalón negro",
+    "coincidencias": [
+      "pantalón negro",
+      "pantalones negros"
+    ],
+    "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+    "afinidades": {
+      "SAC-0417": 0.85,
+      "SAC-0390": 0.6,
+      "SAC-0388": 0.85,
+      "SAC-0233": 0.8,
+      "SAC-0451": 0.8,
+      "SAC-0512": 0.3,
+      "SAC-0602": 0.75,
+      "SAC-0187": 0.8
+    }
+  }
+]

@@ -17,6 +17,8 @@ CASES = [
      ("Subo mi presupuesto a 134000 pesos", {"accion": "recomendar", "total": 134000})],
     [(WEDDING.replace("camisa M", "camisa XL"), {"accion": "aclarar", "campo": "camisa"})],
     [(WEDDING.replace("un casamiento de noche", "una excursión a la montaña"), {"accion": "sin evidencia"})],
+    [("Tengo una cena de trabajo en invierno. Llevo mi pantalón negro. Uso saco 52 y camisa M. Tengo 350000 pesos.",
+      {"accion": "recomendar", "total": 150900})],
     [(WEDDING.replace("saco 50 y ", ""), {"accion": "preguntar", "campo": "talle"}),
      ("Talle 50", {"accion": "recomendar", "total": 253400})],
 ]

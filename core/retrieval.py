@@ -25,34 +25,32 @@ def cosine(a, b):
     return sum(x * b.get(key, 0) for key, x in a.items()) / norm if norm else 0.0
 
 
-def has_black_pants(request):
-    return bool(re.search(r"\bpantalon(?:es)?\s+negros?\b", normalize(request["propias"])))
-
-
 def search(db, request):
-    event = normalize(request["evento"])
-    is_wedding = re.search(r"\b(?:casamiento|boda)\b", event) and "noche" in event.split()
-    is_summer = normalize(request["estacion"].strip()) == "verano"
-    if not is_wedding or not is_summer:
-        field = "evento" if not is_wedding else "estacion"
-        return {}, dict(accion="sin evidencia", campo=field,
-                        detalle="Las guías cubren casamientos de noche en verano. "
-                                "¿Te sirve una consulta para esa ocasión y estación?")
-
-    sources = [("GUIA-07", "casamiento"), ("GUIA-03", "verano")]
-    if has_black_pants(request):
-        sources.append(("GUIA-12", '"pantalón negro"'))
     guides = []
-    for source, query in sources:
-        row = db.execute("SELECT id,texto FROM guias WHERE guias MATCH ? AND id=?",
-                         (query, source)).fetchone()
-        if not row:
-            return {}, dict(accion="sin evidencia", campo="guias",
-                            detalle="Falta una guía para respaldar esta combinación. "
-                                    "¿Qué preferencia de estilo podríamos revisar?")
-        guides.append(dict(row))
+    keywords = []
+    for field in ("evento", "estacion", "propias"):
+        tokens = re.findall(r"\w+", normalize(request[field]))
+        words = set(tokens)
+        phrase = " " + " ".join(tokens) + " "
+        rows = db.execute("""SELECT g.id, g.texto, g.campo, g.nombre, g.terminos_busqueda, a.alias
+                             FROM guia g JOIN alias_guia a USING(id) WHERE g.campo=?""", (field,))
+        matches = {row["id"]: {key: row[key] for key in ("id", "texto", "campo", "nombre", "terminos_busqueda")}
+                   for row in rows if (f" {row['alias']} " in phrase if field == "propias"
+                                       else set(row["alias"].split()) <= words)}
+        if not matches and field == "propias":
+            continue
+        if len(matches) != 1:
+            labels = [row["nombre"] for row in matches.values()] or [
+                row["nombre"] for row in db.execute("SELECT nombre FROM guia WHERE campo=?", (field,))]
+            return {}, dict(accion="sin evidencia", campo=field,
+                            detalle=f"Para {field}, las guías contemplan {', '.join(labels)}. "
+                                    "¿Cuál de esas opciones corresponde a tu pedido?")
+        guide = next(iter(matches.values()))
+        keywords.append(guide.pop("terminos_busqueda"))
+        guides.append(guide)
 
     query = " ".join(request.get(key, "") for key in ("evento", "estacion", "propias", "color"))
+    query += " " + " ".join(keywords)
     cards = []
     for category in (["saco", "camisa"] if "camisa" in request else ["saco"]):
         vector = vectorize(query + " " + category)

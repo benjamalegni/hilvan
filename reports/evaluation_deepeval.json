@@ -41,7 +41,7 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con tu pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
             "ranking": {
               "semantico": [
                 [
@@ -159,30 +159,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -323,7 +335,7 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con tu pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
             "ranking": {
               "semantico": [
                 [
@@ -441,30 +453,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -557,14 +581,14 @@
             "accion": "sin evidencia",
             "campo": "evento",
             "menciona": [
-              "casamientos",
-              "verano"
+              "casamiento",
+              "cumpleaños"
             ]
           },
           "observado": {
             "accion": "sin evidencia",
             "campo": "evento",
-            "detalle": "Las guías cubren casamientos de noche en verano. ¿Te sirve una consulta para esa ocasión y estación?",
+            "detalle": "Para evento, las guías contemplan casamiento de noche, casamiento de día, cumpleaños, cena de trabajo, graduación. ¿Cuál de esas opciones corresponde a tu pedido?",
             "evidencia": {}
           },
           "metricas": {
@@ -607,15 +631,21 @@
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -701,7 +731,7 @@
               }
             ],
             "total": 134000,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.85 por ocasión y 1.00 por estación. Combinar con tu pantalón negro aporta 0.80.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.85 por ocasión y 1.00 por estación. Combinar con pantalón negro aporta 0.80.",
             "ranking": {
               "semantico": [
                 [
@@ -726,30 +756,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -854,7 +896,7 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con tu pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
             "ranking": {
               "semantico": [
                 [
@@ -972,30 +1014,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1101,7 +1155,7 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con tu pantalón negro aporta 0.80. La camisa de lino suma 0.02. El saco cumple tu preferencia de color (verde).",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02. El saco cumple tu preferencia de color (verde).",
             "ranking": {
               "semantico": [
                 [
@@ -1147,30 +1201,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1276,7 +1342,7 @@
               }
             ],
             "total": 227900,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con tu pantalón negro aporta 0.80. El saco cumple tu preferencia de color (verde).",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. El saco cumple tu preferencia de color (verde).",
             "ranking": {
               "semantico": [
                 [
@@ -1304,30 +1370,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1432,15 +1510,21 @@
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1546,15 +1630,21 @@
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1672,7 +1762,7 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con tu pantalón negro aporta 0.85. La camisa de lino suma 0.02. El saco cumple tu preferencia de color (azul).",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02. El saco cumple tu preferencia de color (azul).",
             "ranking": {
               "semantico": [
                 [
@@ -1718,30 +1808,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1847,7 +1949,7 @@
               }
             ],
             "total": 237400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con tu pantalón negro aporta 0.85. El saco cumple tu preferencia de color (azul).",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. El saco cumple tu preferencia de color (azul).",
             "ranking": {
               "semantico": [
                 [
@@ -1875,30 +1977,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -1991,15 +2105,21 @@
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -2116,7 +2236,7 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con tu pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
             "ranking": {
               "semantico": [
                 [
@@ -2234,30 +2354,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -2363,7 +2495,7 @@
               }
             ],
             "total": 243900,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con tu pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
             "ranking": {
               "semantico": [
                 [
@@ -2445,30 +2577,42 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               },
               {
                 "id": "GUIA-12",
-                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 },
                 {
                   "id": "GUIA-12",
-                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche."
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
                 }
               ],
               "fichas": [
@@ -2585,7 +2729,7 @@
               }
             ],
             "total": 253400,
-            "criterio": "Para la boda de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. La camisa de lino suma 0.02.",
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. La camisa de lino suma 0.02.",
             "ranking": {
               "semantico": [
                 [
@@ -2697,22 +2841,30 @@
             "guias": [
               {
                 "id": "GUIA-07",
-                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
               },
               {
                 "id": "GUIA-03",
-                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
               }
             ],
             "evidencia": {
               "guias": [
                 {
                   "id": "GUIA-07",
-                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado."
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
                 },
                 {
                   "id": "GUIA-03",
-                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
                 }
               ],
               "fichas": [
@@ -2788,7 +2940,1584 @@
         }
       ],
       "aprobado": true
+    },
+    {
+      "caso": "Cuatro situaciones con el mismo guardarropa",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "cumpleaños",
+            "estacion": "primavera",
+            "propias": "ninguna",
+            "talle": 50,
+            "presupuesto": 350000,
+            "camisa": "M"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0512",
+              "CAM-1150"
+            ],
+            "total": 148800,
+            "guias": [
+              "GUIA-09",
+              "GUIA-05"
+            ],
+            "pertinentes": [
+              "SAC-0512",
+              "SAC-0390"
+            ]
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "ninguna",
+            "catalogo": [
+              {
+                "id": "SAC-0512",
+                "nombre": "Saco algodón beige",
+                "precio": 109900,
+                "talle": "50",
+                "unidades": 4
+              },
+              {
+                "id": "CAM-1150",
+                "nombre": "Camisa algodón blanca",
+                "precio": 38900,
+                "talle": "M",
+                "unidades": 7
+              }
+            ],
+            "total": 148800,
+            "criterio": "Para tu cumpleaños en primavera, el saco suma 0.95 por ocasión y 1.00 por estación.",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0390",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0390",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.95,
+                    "temporada": 1.0,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.95,
+                  "similitud": 0.817424
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.95,
+                    "temporada": 1.0,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.95,
+                  "similitud": 0.800852
+                },
+                {
+                  "ids": [
+                    "SAC-0390",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.98,
+                    "temporada": 0.9,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.88,
+                  "similitud": 0.761928
+                },
+                {
+                  "ids": [
+                    "SAC-0390",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.98,
+                    "temporada": 0.9,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.88,
+                  "similitud": 0.745356
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.75,
+                  "similitud": 0.545806
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.75,
+                  "similitud": 0.529234
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.65,
+                    "temporada": 0.88,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.53,
+                  "similitud": 0.550624
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.65,
+                    "temporada": 0.88,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.53,
+                  "similitud": 0.534053
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-09",
+                "texto": "En cumpleaños se admiten sacos relajados de algodón o lino blanco. Para una fiesta en clima frío, el terciopelo aporta textura.",
+                "campo": "evento",
+                "nombre": "cumpleaños"
+              },
+              {
+                "id": "GUIA-05",
+                "texto": "En primavera se recomiendan algodón, lino y mezclas de peso medio.",
+                "campo": "estacion",
+                "nombre": "primavera"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-09",
+                  "texto": "En cumpleaños se admiten sacos relajados de algodón o lino blanco. Para una fiesta en clima frío, el terciopelo aporta textura.",
+                  "campo": "evento",
+                  "nombre": "cumpleaños"
+                },
+                {
+                  "id": "GUIA-05",
+                  "texto": "En primavera se recomiendan algodón, lino y mezclas de peso medio.",
+                  "campo": "estacion",
+                  "nombre": "primavera"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.856349
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.745356
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.322749
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.313112
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.09759
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.074536
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.778499
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.745356
+                }
+              ]
+            }
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "evento": "boda de día",
+            "estacion": "verano"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0512",
+              "CAM-1102"
+            ],
+            "total": 164800,
+            "guias": [
+              "GUIA-08",
+              "GUIA-03"
+            ],
+            "pertinentes": [
+              "SAC-0512",
+              "SAC-0388"
+            ]
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "ninguna",
+            "catalogo": [
+              {
+                "id": "SAC-0512",
+                "nombre": "Saco algodón beige",
+                "precio": 109900,
+                "talle": "50",
+                "unidades": 4
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 164800,
+            "criterio": "Para tu boda de día en verano, el saco suma 0.98 por ocasión y 1.00 por estación. La camisa de lino suma 0.02.",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.98,
+                    "temporada": 1.0,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.0,
+                  "similitud": 0.627574
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.98,
+                    "temporada": 1.0,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.98,
+                  "similitud": 0.64049
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.85,
+                    "temporada": 0.9,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 1.77,
+                  "similitud": 0.569983
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.85,
+                    "temporada": 0.9,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.75,
+                  "similitud": 0.582898
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.7,
+                    "temporada": 0.95,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 1.67,
+                  "similitud": 0.534521
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.7,
+                    "temporada": 0.95,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.65,
+                  "similitud": 0.547437
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-08",
+                "texto": "Para bodas de día, el azul y el beige admiten camisas claras. Reservar el blanco integral para los protagonistas.",
+                "campo": "evento",
+                "nombre": "casamiento de día"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-08",
+                  "texto": "Para bodas de día, el azul y el beige admiten camisas claras. Reservar el blanco integral para los protagonistas.",
+                  "campo": "evento",
+                  "nombre": "casamiento de día"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.6742
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.580948
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.559017
+                },
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.559017
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.503115
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.488094
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.084515
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.06455
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.60678
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.580948
+                }
+              ]
+            }
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "evento": "cena de trabajo",
+            "estacion": "invierno",
+            "talle": 52
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0187",
+              "CAM-1150"
+            ],
+            "total": 150900,
+            "guias": [
+              "GUIA-10",
+              "GUIA-04"
+            ],
+            "pertinentes": [
+              "SAC-0187"
+            ]
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "ninguna",
+            "catalogo": [
+              {
+                "id": "SAC-0187",
+                "nombre": "Saco lana gris oscuro",
+                "precio": 112000,
+                "talle": "52",
+                "unidades": 2
+              },
+              {
+                "id": "CAM-1150",
+                "nombre": "Camisa algodón blanca",
+                "precio": 38900,
+                "talle": "M",
+                "unidades": 7
+              }
+            ],
+            "total": 150900,
+            "criterio": "Para tu cena de trabajo en invierno, el saco suma 0.95 por ocasión y 1.00 por estación.",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0187",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0187",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0187",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.95,
+                    "temporada": 1.0,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.95,
+                  "similitud": 0.379365
+                },
+                {
+                  "ids": [
+                    "SAC-0187",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.95,
+                    "temporada": 1.0,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.95,
+                  "similitud": 0.377964
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-10",
+                "texto": "Para una cena de trabajo, preferir azul marino o gris y una camisa sobria. La lana oscura funciona bien cuando refresca.",
+                "campo": "evento",
+                "nombre": "cena de trabajo"
+              },
+              {
+                "id": "GUIA-04",
+                "texto": "En invierno, elegir lana o terciopelo por su abrigo. Una camisa de algodón puede usarse debajo.",
+                "campo": "estacion",
+                "nombre": "invierno"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-10",
+                  "texto": "Para una cena de trabajo, preferir azul marino o gris y una camisa sobria. La lana oscura funciona bien cuando refresca.",
+                  "campo": "evento",
+                  "nombre": "cena de trabajo"
+                },
+                {
+                  "id": "GUIA-04",
+                  "texto": "En invierno, elegir lana o terciopelo por su abrigo. Una camisa de algodón puede usarse debajo.",
+                  "campo": "estacion",
+                  "nombre": "invierno"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.692935
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.545545
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.545545
+                },
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.49099
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.476331
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.412393
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.065795
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.062994
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.065795
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.062994
+                }
+              ]
+            }
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "evento": "graduación",
+            "estacion": "otoño",
+            "talle": 50
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0602",
+              "CAM-1150"
+            ],
+            "total": 297900,
+            "guias": [
+              "GUIA-11",
+              "GUIA-06"
+            ],
+            "pertinentes": [
+              "SAC-0451",
+              "SAC-0602"
+            ]
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "ninguna",
+            "catalogo": [
+              {
+                "id": "SAC-0602",
+                "nombre": "Saco terciopelo bordó",
+                "precio": 259000,
+                "talle": "50",
+                "unidades": 1
+              },
+              {
+                "id": "CAM-1150",
+                "nombre": "Camisa algodón blanca",
+                "precio": 38900,
+                "talle": "M",
+                "unidades": 7
+              }
+            ],
+            "total": 297900,
+            "criterio": "Para tu graduación en otoño, el saco suma 0.98 por ocasión y 0.90 por estación.",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0602",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0602",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0602",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.98,
+                    "temporada": 0.9,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.88,
+                  "similitud": 0.141307
+                },
+                {
+                  "ids": [
+                    "SAC-0602",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.98,
+                    "temporada": 0.9,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.88,
+                  "similitud": 0.139591
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.99,
+                    "temporada": 0.55,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.54,
+                  "similitud": 0.364393
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.99,
+                    "temporada": 0.55,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.54,
+                  "similitud": 0.362678
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.65,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.45,
+                  "similitud": 0.34096
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.65,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.45,
+                  "similitud": 0.339245
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 0.7,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.25,
+                  "similitud": 0.080582
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 0.7,
+                    "camisa_lino": 0.0
+                  },
+                  "puntaje": 1.25,
+                  "similitud": 0.078867
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-11",
+                "texto": "Para una graduación se sugieren sacos de tonos profundos. El verde botella y el bordó dan contraste con una camisa clara.",
+                "campo": "evento",
+                "nombre": "graduación"
+              },
+              {
+                "id": "GUIA-06",
+                "texto": "En otoño funcionan la lana y el terciopelo. En días templados también se puede elegir algodón o tejido tropical.",
+                "campo": "estacion",
+                "nombre": "otoño"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-11",
+                  "texto": "Para una graduación se sugieren sacos de tonos profundos. El verde botella y el bordó dan contraste con una camisa clara.",
+                  "campo": "evento",
+                  "nombre": "graduación"
+                },
+                {
+                  "id": "GUIA-06",
+                  "texto": "En otoño funcionan la lana y el terciopelo. En días templados también se puede elegir algodón o tejido tropical.",
+                  "campo": "estacion",
+                  "nombre": "otoño"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.648204
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.601338
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.601338
+                },
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.601338
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.385758
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.202031
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.080582
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.077152
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.080582
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.077152
+                }
+              ]
+            }
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Boda sin horario",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "boda",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "esperado": {
+            "accion": "sin evidencia",
+            "campo": "evento",
+            "menciona": [
+              "casamiento de día",
+              "casamiento de noche"
+            ]
+          },
+          "observado": {
+            "accion": "sin evidencia",
+            "campo": "evento",
+            "detalle": "Para evento, las guías contemplan casamiento de noche, casamiento de día, cumpleaños, cena de trabajo, graduación. ¿Cuál de esas opciones corresponde a tu pedido?",
+            "evidencia": {}
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Estación sin cobertura",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "casamiento de noche",
+            "estacion": "desconocida",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "esperado": {
+            "accion": "sin evidencia",
+            "campo": "estacion",
+            "menciona": [
+              "invierno",
+              "verano"
+            ]
+          },
+          "observado": {
+            "accion": "sin evidencia",
+            "campo": "estacion",
+            "detalle": "Para estacion, las guías contemplan verano, invierno, primavera, otoño. ¿Cuál de esas opciones corresponde a tu pedido?",
+            "evidencia": {}
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
+    },
+    {
+      "caso": "Otra opción junto con un aumento del presupuesto",
+      "turnos": [
+        {
+          "entrada": {
+            "evento": "casamiento de noche",
+            "estacion": "verano",
+            "propias": "pantalón negro",
+            "talle": 50,
+            "presupuesto": 280000,
+            "camisa": "M"
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0388",
+              "CAM-1102"
+            ],
+            "total": 253400
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0388",
+                "nombre": "Saco tropical azul marino",
+                "precio": 198500,
+                "talle": "50",
+                "unidades": 3
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 253400,
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.90 por ocasión y 0.90 por estación. Combinar con pantalón negro aporta 0.85. La camisa de lino suma 0.02.",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0388",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0388",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.67,
+                  "similitud": 0.538367
+                },
+                {
+                  "ids": [
+                    "SAC-0388",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.9,
+                    "temporada": 0.9,
+                    "combina": 0.85,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.65,
+                  "similitud": 0.545729
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.57,
+                  "similitud": 0.527236
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.55,
+                  "similitud": 0.534598
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 1.87,
+                  "similitud": 0.338495
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.85,
+                  "similitud": 0.345857
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.802955
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.723339
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.086711
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.331133
+                }
+              ]
+            }
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        },
+        {
+          "entrada": {
+            "alternativa": true,
+            "presupuesto": 290000
+          },
+          "esperado": {
+            "accion": "recomendar",
+            "ids": [
+              "SAC-0451",
+              "CAM-1102"
+            ],
+            "total": 243900
+          },
+          "observado": {
+            "accion": "recomendar",
+            "propias": "pantalón negro",
+            "catalogo": [
+              {
+                "id": "SAC-0451",
+                "nombre": "Saco mezcla lino verde botella",
+                "precio": 189000,
+                "talle": "50",
+                "unidades": 2
+              },
+              {
+                "id": "CAM-1102",
+                "nombre": "Camisa lino-algodón blanca",
+                "precio": 54900,
+                "talle": "M",
+                "unidades": 12
+              }
+            ],
+            "total": 243900,
+            "criterio": "Para tu casamiento de noche en verano, el saco suma 0.80 por ocasión y 0.95 por estación. Combinar con pantalón negro aporta 0.80. La camisa de lino suma 0.02.",
+            "ranking": {
+              "semantico": [
+                [
+                  "SAC-0451",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0451",
+                  "CAM-1102"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1150"
+                ],
+                [
+                  "SAC-0512",
+                  "CAM-1102"
+                ]
+              ],
+              "compatibilidad": [
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 2.57,
+                  "similitud": 0.527236
+                },
+                {
+                  "ids": [
+                    "SAC-0451",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.8,
+                    "temporada": 0.95,
+                    "combina": 0.8,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 2.55,
+                  "similitud": 0.534598
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1102"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0.02
+                  },
+                  "puntaje": 1.87,
+                  "similitud": 0.338495
+                },
+                {
+                  "ids": [
+                    "SAC-0512",
+                    "CAM-1150"
+                  ],
+                  "aportes": {
+                    "ocasion": 0.55,
+                    "temporada": 1.0,
+                    "combina": 0.3,
+                    "camisa_lino": 0
+                  },
+                  "puntaje": 1.85,
+                  "similitud": 0.345857
+                }
+              ]
+            },
+            "guias": [
+              {
+                "id": "GUIA-07",
+                "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                "campo": "evento",
+                "nombre": "casamiento de noche"
+              },
+              {
+                "id": "GUIA-03",
+                "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                "campo": "estacion",
+                "nombre": "verano"
+              },
+              {
+                "id": "GUIA-12",
+                "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                "campo": "propias",
+                "nombre": "pantalón negro"
+              }
+            ],
+            "evidencia": {
+              "guias": [
+                {
+                  "id": "GUIA-07",
+                  "texto": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
+                  "campo": "evento",
+                  "nombre": "casamiento de noche"
+                },
+                {
+                  "id": "GUIA-03",
+                  "texto": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno.",
+                  "campo": "estacion",
+                  "nombre": "verano"
+                },
+                {
+                  "id": "GUIA-12",
+                  "texto": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
+                  "campo": "propias",
+                  "nombre": "pantalón negro"
+                }
+              ],
+              "fichas": [
+                {
+                  "id": "SAC-0417",
+                  "texto": "Saco lino azul noche",
+                  "categoria": "saco",
+                  "similitud": 0.802955
+                },
+                {
+                  "id": "SAC-0233",
+                  "texto": "Saco lino gris carbón",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0388",
+                  "texto": "Saco tropical azul marino",
+                  "categoria": "saco",
+                  "similitud": 0.745601
+                },
+                {
+                  "id": "SAC-0451",
+                  "texto": "Saco mezcla lino verde botella",
+                  "categoria": "saco",
+                  "similitud": 0.723339
+                },
+                {
+                  "id": "SAC-0512",
+                  "texto": "Saco algodón beige",
+                  "categoria": "saco",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "SAC-0187",
+                  "texto": "Saco lana gris oscuro",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0390",
+                  "texto": "Saco lino blanco roto",
+                  "categoria": "saco",
+                  "similitud": 0.331133
+                },
+                {
+                  "id": "SAC-0602",
+                  "texto": "Saco terciopelo bordó",
+                  "categoria": "saco",
+                  "similitud": 0.086711
+                },
+                {
+                  "id": "CAM-1150",
+                  "texto": "Camisa algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.345857
+                },
+                {
+                  "id": "CAM-1102",
+                  "texto": "Camisa lino-algodón blanca",
+                  "categoria": "camisa",
+                  "similitud": 0.331133
+                }
+              ]
+            }
+          },
+          "metricas": {
+            "pertinencia": true,
+            "fidelidad": true,
+            "accion": true
+          },
+          "aprobado": true
+        }
+      ],
+      "aprobado": true
     }
   ],
-  "aprobados": 10
+  "aprobados": 14
 }

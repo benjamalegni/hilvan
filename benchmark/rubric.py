@@ -1,9 +1,10 @@
 """Three binary metrics. The oracle reads source data independently of the graph."""
 import json
 
-from core.data import CATALOG_PATH, normalize
+from core.data import CATALOG_PATH, SOURCES_PATH, normalize
 
 DATA = json.loads(CATALOG_PATH.read_text())
+GUIDES = {g["id"]: g for g in json.loads(SOURCES_PATH.read_text())}
 PRODUCTS = {product["id"]: product for product in DATA["sacos"] + DATA["camisas"]}
 
 
@@ -24,7 +25,7 @@ def check_relevance(result, expected, request):
     evidence = result.get("evidencia", {})
     if expected["accion"] in ("preguntar", "sin evidencia"):
         return not evidence.get("guias") and not evidence.get("fichas")
-    guides = {"GUIA-07", "GUIA-03"}
+    guides = set(expected.get("guias", ["GUIA-07", "GUIA-03"]))
     if request["propias"] == "pantalón negro":
         guides.add("GUIA-12")
     cards = {product["id"] for product in evidence.get("fichas", [])}
@@ -34,15 +35,16 @@ def check_relevance(result, expected, request):
     # Independent editorial judgment for a summer night wedding (guides 07 and 03).
     references = {"SAC-0417", "SAC-0388", "SAC-0233", "SAC-0451"}
     first = [card["id"] for card in evidence.get("fichas", []) if card["id"].startswith("SAC")][:3]
-    return (len(references.intersection(first)) >= 2
+    return (len(set(expected.get("pertinentes", references)).intersection(first)) >= (1 if "pertinentes" in expected else 2)
             and guides == {guide["id"] for guide in evidence.get("guias", [])} and cards == expected_cards
             and all(PRODUCTS[card["id"]]["n"] == card["texto"] for card in evidence["fichas"]))
 
 
 def check_fidelity(result, expected, request):
     evidence = result.get("evidencia", {})
-    if any(DATA["guias"].get(guide["id"]) != guide["texto"] for guide in evidence.get("guias", [])):
+    if any(GUIDES.get(guide["id"], {}).get("texto") != guide["texto"] for guide in evidence.get("guias", [])):
         return False
+    sources = {g["campo"]: GUIDES[g["id"]] for g in evidence.get("guias", [])}
     if result["accion"] != "recomendar":
         if "catalogo" in result or "total" in result:
             return False
@@ -51,7 +53,7 @@ def check_fidelity(result, expected, request):
             return result.get("minimo") == expected["minimo"] and str(expected["minimo"]) in result.get("detalle", "")
         if expected.get("campo") == "stock":
             jackets = [product for product in DATA["sacos"] if product["col"] == request["color"] and
-                       min(product["f"]["ocasion"], product["f"]["temporada"]) >= .5]
+                       min(sources[k]["afinidades"][product["id"]] for k in ("evento", "estacion")) >= .5]
             return bool(jackets) and all(product["stock"].get(str(request["talle"]), 0) == 0 for product in jackets)
         if expected.get("campo") == "camisa":
             return all(product["stock"].get(request["camisa"], 0) == 0 for product in DATA["camisas"])
@@ -73,12 +75,15 @@ def check_fidelity(result, expected, request):
         if jacket and "color" in request and original["col"] not in normalize(request["color"]).split():
             return False
     best = result["ranking"]["compatibilidad"][0]
-    features = PRODUCTS[products[0]["id"]]["f"]
-    contributions = {key: features[key] for key in ("ocasion", "temporada")}
-    if request["propias"] == "pantalón negro":
-        contributions["combina"] = features["combina"]
+    sku = products[0]["id"]
+    contributions = {"ocasion": sources["evento"]["afinidades"][sku],
+                     "temporada": sources["estacion"]["afinidades"][sku]}
+    if "propias" in sources:
+        contributions["combina"] = sources["propias"]["afinidades"][sku]
     if len(products) == 2:
-        contributions["camisa_lino"] = .02 if "lino" in products[1]["nombre"] else 0
+        contributions["camisa_lino"] = sources["estacion"].get("bono_camisa_lino", 0) if "lino" in products[1]["nombre"] else 0
+    if any(request[key] not in result["criterio"] for key in ("evento", "estacion")):
+        return False
     return (best["ids"] == [product["id"] for product in products] and best["aportes"] == contributions
             and best["puntaje"] == round(sum(contributions.values()), 4)
             and sum(product["precio"] for product in products) == result["total"] <= request["presupuesto"])

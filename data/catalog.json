@@ -13,11 +13,6 @@
         "52": 1
       },
       "sem": 0.91,
-      "f": {
-        "ocasion": 0.95,
-        "combina": 0.85,
-        "temporada": 1
-      },
       "perfil": 0.82,
       "perfilNC": 0.78,
       "cf": 0.64,
@@ -35,11 +30,6 @@
         "52": 2
       },
       "sem": 0.89,
-      "f": {
-        "ocasion": 0.35,
-        "combina": 0.6,
-        "temporada": 1
-      },
       "perfil": 0.4,
       "perfilNC": 0.55,
       "cf": 0.3,
@@ -58,11 +48,6 @@
         "56": 1
       },
       "sem": 0.84,
-      "f": {
-        "ocasion": 0.9,
-        "combina": 0.85,
-        "temporada": 0.9
-      },
       "perfil": 0.86,
       "perfilNC": 0.74,
       "cf": 0.78,
@@ -81,11 +66,6 @@
         "56": 1
       },
       "sem": 0.8,
-      "f": {
-        "ocasion": 0.85,
-        "combina": 0.8,
-        "temporada": 1
-      },
       "perfil": 0.74,
       "perfilNC": 0.72,
       "cf": 0.52,
@@ -102,11 +82,6 @@
         "52": 1
       },
       "sem": 0.78,
-      "f": {
-        "ocasion": 0.8,
-        "combina": 0.8,
-        "temporada": 0.95
-      },
       "perfil": 0.45,
       "perfilNC": 0.73,
       "cf": 0.55,
@@ -125,11 +100,6 @@
         "52": 2
       },
       "sem": 0.76,
-      "f": {
-        "ocasion": 0.55,
-        "combina": 0.3,
-        "temporada": 1
-      },
       "perfil": 0.5,
       "perfilNC": 0.52,
       "cf": 0.58,
@@ -147,11 +117,6 @@
         "52": 1
       },
       "sem": 0.7,
-      "f": {
-        "ocasion": 0.85,
-        "combina": 0.75,
-        "temporada": 0.2
-      },
       "perfil": 0.3,
       "perfilNC": 0.35,
       "cf": 0.22,
@@ -168,11 +133,6 @@
         "56": 2
       },
       "sem": 0.66,
-      "f": {
-        "ocasion": 0.8,
-        "combina": 0.8,
-        "temporada": 0.15
-      },
       "perfil": 0.6,
       "perfilNC": 0.58,
       "cf": 0.35,
@@ -198,10 +158,5 @@
         "M": 7
       }
     }
-  ],
-  "guias": {
-    "GUIA-07": "Casamiento de noche: saco oscuro con camisa clara; corbata opcional en verano; evitar blanco total como invitado.",
-    "GUIA-12": "Con pantalón negro funcionan azul marino, gris carbón y verdes profundos; evitar beige y marrón claro de noche.",
-    "GUIA-03": "En verano: lino, mezcla lino y tropical. Terciopelo y lana gruesa son de invierno."
-  }
+  ]
 }

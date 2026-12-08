@@ -10,7 +10,7 @@ CASES = {
         (INITIAL_REQUEST | {"talle": None}, dict(accion="preguntar", campo="talle", menciona=["talle"])),
         ({"talle": 50}, TYPICAL)],
     "Evento fuera del corpus": [(INITIAL_REQUEST | {"evento": "excursión de montaña"},
-        dict(accion="sin evidencia", campo="evento", menciona=["casamientos", "verano"]))],
+        dict(accion="sin evidencia", campo="evento", menciona=["casamiento", "cumpleaños"]))],
     "Presupuesto inferior al mínimo viable": [
         (INITIAL_REQUEST | {"talle": 56, "presupuesto": 120000, "camisa": None},
          dict(accion="aclarar", campo="presupuesto", minimo=134000, menciona=["presupuesto", "134000"])),
@@ -28,3 +28,28 @@ CASES = {
     "Prenda propia fuera de la guía de pantalón negro": [(INITIAL_REQUEST | {"propias": "pantalón azul"},
         dict(accion="recomendar", ids=["SAC-0388", "CAM-1102"], total=253400))],
 }
+
+# A single conversation changes occasion and season while retaining budget and shirt size.
+CASES["Cuatro situaciones con el mismo guardarropa"] = [
+    (INITIAL_REQUEST | dict(evento="cumpleaños", estacion="primavera", propias="ninguna", presupuesto=350000),
+     dict(accion="recomendar", ids=["SAC-0512", "CAM-1150"], total=148800,
+          guias=["GUIA-09", "GUIA-05"], pertinentes=["SAC-0512", "SAC-0390"])),
+    (dict(evento="boda de día", estacion="verano"),
+     dict(accion="recomendar", ids=["SAC-0512", "CAM-1102"], total=164800,
+          guias=["GUIA-08", "GUIA-03"], pertinentes=["SAC-0512", "SAC-0388"])),
+    (dict(evento="cena de trabajo", estacion="invierno", talle=52),
+     dict(accion="recomendar", ids=["SAC-0187", "CAM-1150"], total=150900,
+          guias=["GUIA-10", "GUIA-04"], pertinentes=["SAC-0187"])),
+    (dict(evento="graduación", estacion="otoño", talle=50),
+     dict(accion="recomendar", ids=["SAC-0602", "CAM-1150"], total=297900,
+          guias=["GUIA-11", "GUIA-06"], pertinentes=["SAC-0451", "SAC-0602"])),
+]
+CASES["Boda sin horario"] = [(INITIAL_REQUEST | dict(evento="boda"),
+    dict(accion="sin evidencia", campo="evento", menciona=["casamiento de día", "casamiento de noche"]))]
+CASES["Estación sin cobertura"] = [(INITIAL_REQUEST | dict(estacion="desconocida"),
+    dict(accion="sin evidencia", campo="estacion", menciona=["invierno", "verano"]))]
+
+CASES["Otra opción junto con un aumento del presupuesto"] = [
+    (INITIAL_REQUEST, TYPICAL),
+    (dict(alternativa=True, presupuesto=290000), GREEN),
+]
