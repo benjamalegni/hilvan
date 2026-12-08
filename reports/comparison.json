@@ -1,0 +1,111 @@
+[
+  {
+    "talle": 46,
+    "accion": "recomendar",
+    "viables": 4,
+    "primero_semantico": [
+      "SAC-0417",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0417",
+      "CAM-1102"
+    ],
+    "posicion_previa": 2,
+    "aportes": {
+      "ocasion": 0.95,
+      "temporada": 1.0,
+      "combina": 0.85,
+      "camisa_lino": 0.02
+    }
+  },
+  {
+    "talle": 48,
+    "accion": "recomendar",
+    "viables": 8,
+    "primero_semantico": [
+      "SAC-0417",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0417",
+      "CAM-1102"
+    ],
+    "posicion_previa": 2,
+    "aportes": {
+      "ocasion": 0.95,
+      "temporada": 1.0,
+      "combina": 0.85,
+      "camisa_lino": 0.02
+    }
+  },
+  {
+    "talle": 50,
+    "accion": "recomendar",
+    "viables": 6,
+    "primero_semantico": [
+      "SAC-0388",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0388",
+      "CAM-1102"
+    ],
+    "posicion_previa": 2,
+    "aportes": {
+      "ocasion": 0.9,
+      "temporada": 0.9,
+      "combina": 0.85,
+      "camisa_lino": 0.02
+    }
+  },
+  {
+    "talle": 52,
+    "accion": "recomendar",
+    "viables": 10,
+    "primero_semantico": [
+      "SAC-0417",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0417",
+      "CAM-1102"
+    ],
+    "posicion_previa": 2,
+    "aportes": {
+      "ocasion": 0.95,
+      "temporada": 1.0,
+      "combina": 0.85,
+      "camisa_lino": 0.02
+    }
+  },
+  {
+    "talle": 54,
+    "accion": "aclarar",
+    "viables": 0,
+    "primero_semantico": null,
+    "primero_compatibilidad": null,
+    "posicion_previa": null,
+    "aportes": null
+  },
+  {
+    "talle": 56,
+    "accion": "recomendar",
+    "viables": 4,
+    "primero_semantico": [
+      "SAC-0233",
+      "CAM-1150"
+    ],
+    "primero_compatibilidad": [
+      "SAC-0233",
+      "CAM-1102"
+    ],
+    "posicion_previa": 3,
+    "aportes": {
+      "ocasion": 0.85,
+      "temporada": 1.0,
+      "combina": 0.8,
+      "camisa_lino": 0.02
+    }
+  }
+]

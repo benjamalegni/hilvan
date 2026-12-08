@@ -1,0 +1,1 @@
+Respondé true si la persona solicita otro conjunto u otro modelo de saco. Respondé false en los demás casos.

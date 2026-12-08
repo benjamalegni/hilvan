@@ -1,88 +1,82 @@
-"""Interfaz de Probador Hilván. Ejecutar con streamlit run vestuario/app.py."""
+"""Hilván fitting room interface. Run with: streamlit run app.py."""
 from contextlib import closing
 from urllib.error import URLError
 
 import streamlit as st
 
-from asistente import MODELO, catalogo, interpretar, resolver_turno
+from core.assistant import QUESTIONS, run_turn
+from core.data import open_catalog
+from core.interpreter import MODEL
 
 st.set_page_config(page_title="Probador Hilván", page_icon="🧵")
-ss = st.session_state
-if "mensajes" not in ss:
-    ss.mensajes, ss.pedido, ss.vistos = [], {}, []
+state = st.session_state
+if "messages" not in state:
+    state.messages, state.request, state.seen = [], {}, []
 
-PREGUNTAS = {
-    "evento": "¿A qué evento vas y en qué momento del día?",
-    "estacion": "¿En qué estación es el evento?",
-    "propias": "¿Qué prendas tuyas querés usar?",
-    "talle": "¿Qué talle de saco usás?",
-    "presupuesto": "¿Cuánto querés gastar como máximo?",
-}
-EJEMPLOS = {
+EXAMPLES = {
     "Casamiento de verano": "Tengo un casamiento de noche en verano. Tengo un pantalón negro, uso saco 50 y camisa M. Puedo gastar hasta 280000 pesos.",
     "Presupuesto ajustado": "Voy a una boda de noche en verano con mi pantalón negro. Busco solo saco en talle 56 por hasta 120000 pesos.",
 }
 
 
-def pesos(numero):
-    return f"${numero:,}".replace(",", ".")
+def format_price(number):
+    return f"${number:,}".replace(",", ".")
 
 
-def respuesta(r):
-    if r["accion"] == "preguntar":
-        st.write(PREGUNTAS[r["campo"]])
-    elif r["accion"] != "recomendar":
-        st.write(r["detalle"])
+def render_response(result):
+    if result["accion"] == "preguntar":
+        st.write(QUESTIONS[result["campo"]])
+    elif result["accion"] != "recomendar":
+        st.write(result["detalle"])
     else:
-        st.write(f"Para combinar con tu ropa: {r['propias']}.")
-        for p in r["catalogo"]:
+        st.write(f"Para combinar con tu ropa: {result['propias']}.")
+        for product in result["catalogo"]:
             with st.container(border=True):
-                st.subheader(p["nombre"])
-                st.write(f"Talle {p['talle']} · {pesos(p['precio'])}")
-                st.caption(f"{p['id']} · {p['unidades']} unidades disponibles")
-        st.metric("Total del catálogo", pesos(r["total"]))
-        st.write(r["criterio"])
+                st.subheader(product["nombre"])
+                st.write(f"Talle {product['talle']} · {format_price(product['precio'])}")
+                st.caption(f"{product['id']} · {product['unidades']} unidades disponibles")
+        st.metric("Total del catálogo", format_price(result["total"]))
+        st.write(result["criterio"])
         with st.expander("Consultar las guías de estilo"):
-            for g in r["guias"]:
-                st.write(f"{g['id']} · {g['texto']}")
+            for guide in result["guias"]:
+                st.write(f"{guide['id']} · {guide['texto']}")
 
 
 st.title("Probador Hilván")
 st.write("Armá tu conjunto con prendas del catálogo y ropa que ya tenés.")
 with st.sidebar:
     st.header("Tu pedido")
-    for k, v in ss.pedido.items():
-        st.text(f"{k.capitalize()} · {pesos(v) if k == 'presupuesto' else v}")
-    if not ss.pedido:
+    for key, value in state.request.items():
+        st.text(f"{key.capitalize()} · {format_price(value) if key == 'presupuesto' else value}")
+    if not state.request:
         st.caption("Tus preferencias aparecen al empezar la conversación.")
-    if st.button("Nueva conversación", disabled=not ss.mensajes):
-        ss.clear()
+    if st.button("Nueva conversación", disabled=not state.messages):
+        state.clear()
         st.rerun()
 
-mensaje = None
-if not ss.mensajes:
+message = None
+if not state.messages:
     st.write("Contame a qué evento vas o probá un caso.")
-    for columna, (etiqueta, ejemplo) in zip(st.columns(2), EJEMPLOS.items()):
-        if columna.button(etiqueta):
-            mensaje = ejemplo
+    for column, (label, example) in zip(st.columns(2), EXAMPLES.items()):
+        if column.button(label):
+            message = example
 
-for texto, resultado in ss.mensajes:
-    st.chat_message("user").text(texto)
+for text, result in state.messages:
+    st.chat_message("user").text(text)
     with st.chat_message("assistant"):
-        respuesta(resultado)
+        render_response(result)
 
-entrada = st.chat_input("Contame qué estás buscando")
-if entrada or mensaje:
-    mensaje = entrada or mensaje
+prompt = st.chat_input("Contame qué estás buscando")
+if prompt or message:
+    message = prompt or message
     try:
         with st.spinner("Consultando tu pedido…"):
-            anterior = ss.mensajes[-1][1] if ss.mensajes else None
-            cambios = interpretar(MODELO, ss.pedido, mensaje, anterior)
-            with closing(catalogo()) as db:
-                estado, vistos, resultado = resolver_turno(db, ss.pedido, ss.vistos, cambios)
+            previous = state.messages[-1][1] if state.messages else None
+            with closing(open_catalog()) as db:
+                turn = run_turn(db, state.request, state.seen, message=message, previous=previous)
     except (ValueError, KeyError, URLError, TimeoutError) as error:
-        st.error(f"No se pudo procesar el mensaje. Verificá Ollama y el modelo {MODELO}. {error}")
+        st.error(f"No se pudo procesar el mensaje. Verificá Ollama y el modelo {MODEL}. {error}")
     else:
-        ss.pedido, ss.vistos = estado, vistos
-        ss.mensajes.append((mensaje, resultado))
+        state.request, state.seen = turn["pedido"], turn["vistos"]
+        state.messages.append((message, turn["salida"]))
         st.rerun()
