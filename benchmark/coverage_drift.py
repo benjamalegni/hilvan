@@ -1,4 +1,4 @@
-"""Class 4: controlled coverage by size and simulated covariate drift."""
+"""Controlled coverage by size and simulated budget drift."""
 import json
 import random
 from collections import Counter

@@ -4,7 +4,7 @@ Trabajo práctico de Aplicaciones con agentes, LLMs y RAG · Módulo 6
 
 **Integrante:** Luka Benjamin Malegni.
 
-Asistente conversacional en español para quien busca que ponerse para una ocasion determinad. Describe con sus propias palabras, en cualquiera de las cuatro estaciones. Combina ropa propia con prendas del catálogo de demostración. Informa cuánto costaría la compra en pesos argentinos y qué guía, ficha y fila de inventario respaldan la elección. Si falta información o el conjunto excede el presupuesto, termina el turno con una pregunta.
+Asistente conversacional en español para quien busca qué ponerse en una ocasión determinada. La persona describe el evento con sus propias palabras e indica en qué estación tendrá lugar. Combina ropa propia con prendas del catálogo de demostración. Informa cuánto costaría la compra en pesos argentinos y qué guía, ficha y fila de inventario respaldan la elección. Si falta información o el conjunto excede el presupuesto, termina el turno con una pregunta.
 
 ## Informe breve y evidencias
 
@@ -19,7 +19,7 @@ Asistente conversacional en español para quien busca que ponerse para una ocasi
 | Restricciones, fuentes y decisiones | 16 casos, 28 turnos aprobados. Un pedido viable costó $253.400. Otro requirió subir el presupuesto a $134.000. También se probaron datos faltantes, falta de evidencia, agotados y cambios de preferencia. | [Casos](benchmark/cases.py) · [Rúbrica](benchmark/rubric.py) · [Resultados por turno](reports/evaluation_deepeval.json) |
 | Conversación con Qwen | 12 turnos aprobados en siete conversaciones. Al pedir otra opción se conservó la camisa y se preguntó qué cambiar al agotarse los conjuntos viables. | [Prueba](benchmark/validate_chat.py) · [Mensajes y salidas](reports/chat_evaluation.json) |
 | Compatibilidad y explicación | En la boda de verano, el bono de lino de 0,02 hizo subir la camisa CAM-1102 del segundo al primer puesto entre los conjuntos viables. | [Análisis](benchmark/analyze.py) · [Comparación](reports/comparison.json) |
-| Cobertura y drift | De 60 pedidos por talle, hubo 55 recomendaciones en 52 y ninguna en 54. El detector alertó en la ventana simulada de presupuestos menores y el control quedó sin alerta. | [Experimento](benchmark/class4.py) · [Mediciones](reports/class4.json) |
+| Cobertura y drift | De 60 pedidos por talle, hubo 55 recomendaciones en 52 y ninguna en 54. El detector alertó en la ventana simulada de presupuestos menores y el control quedó sin alerta. | [Experimento](benchmark/coverage_drift.py) · [Mediciones](reports/coverage_drift.json) |
 
 **Limitaciones.** El inventario es una foto de demostración y no permite reservar stock. Los puntajes reflejan criterios editoriales. El análisis por talle mide cobertura del catálogo. Evaluar fairness demográfica requeriría datos de usuarios y decisiones reales. Las ventanas de drift son sintéticas y el chat libre depende del modelo local. [Comandos de validación](#evaluación-y-optimización-del-prompt)
 
@@ -143,13 +143,13 @@ Para una graduación en otoño, en talle 50 con camisa M, sin ropa propia y con 
 
 Al variar sólo el talle de saco, las cantidades de conjuntos viables para 46, 48, 50, 52, 54 y 56 son **4, 8, 6, 10, 0 y 4**. En 54 se pide aclaración. En los cinco talles con stock ambos métodos difieren en la primera combinación. Este ejercicio mide cobertura del inventario simulado. Para evaluar fairness demográfica harían falta usuarios, grupos y resultados observados. [Análisis reproducible](benchmark/analyze.py)
 
-## Explicabilidad, Fairness y Drift
+## Explicabilidad, cobertura por talle y drift
 
-Para repetir el experimento desde la raíz, ejecutá `python -m benchmark.class4`. [Código](benchmark/class4.py) · [Resultados](reports/class4.json)
+- **Explicabilidad local.** Para que la persona pueda entender por qué se le recomienda un conjunto, la interfaz muestra cuánto aporta cada criterio al puntaje. En el ejemplo de la boda, dos conjuntos llevaban el mismo saco. La camisa de lino sumó 0,02 puntos por la estación y llevó su conjunto de 2,65 a 2,67, suficiente para pasar del segundo al primer puesto. [Comparación de los conjuntos](reports/comparison.json)
+- **Cobertura por talle.** Para saber si el catálogo ofrece opciones con la misma frecuencia en todos los talles, se repitieron los mismos 60 pedidos por talle, variando ocasión, estación y presupuesto. De los 360 pedidos, el talle 52 obtuvo una recomendación en 55 de sus 60 casos. En talle 54, los 60 terminaron en una aclaración por falta de ese talle. La brecha fue de 91,67 puntos porcentuales. Este resultado identifica un faltante del inventario simulado. [Resultados por talle](reports/coverage_drift.json)
+- **Drift del presupuesto.** Para detectar cambios en lo que los usuarios pueden gastar, se comparó una distribución de referencia con dos ventanas simuladas de 100 pedidos cada una. Se usó la distancia de Kolmogorov–Smirnov y se estimó el valor p con 999 permutaciones. Con un umbral de 0,05, el control quedó sin alerta (D = 0,13, p = 0,240) y la ventana con presupuestos menores activó la alerta (D = 0,78, p = 0,001). [Resultados del detector](reports/coverage_drift.json)
 
-- **Explicabilidad local.** En la recomendación, abrí «Comparar la recomendación con la búsqueda semántica». Si los métodos eligen conjuntos distintos, se muestran las diferencias de puntaje atribuibles a cada característica. La suma explica el cambio de orden. Los puntos son afinidades editoriales. Calibrar una probabilidad de aceptación requeriría observar qué recomendaciones aceptan los usuarios.
-- **Cobertura por grupo.** Se ejecutaron 360 pedidos estructurados, con las mismas cinco ocasiones, cuatro estaciones y tres presupuestos para cada talle. En 52 se pudo recomendar en 55 de 60 casos y en 54 en 0 de 60. La brecha es de 91,67 puntos porcentuales. El informe desglosa las causas de aclaración. Esta disparidad describe el inventario simulado; una afirmación sobre fairness demográfica requeriría datos de personas y resultados observados.
-- **Drift de covariables.** Se compararon presupuestos de dos ventanas sintéticas con la misma referencia de 100 pedidos. Se usó la distancia de Kolmogorov–Smirnov y 999 permutaciones para estimar el valor p con importes repetidos, con umbral 0,05. El control dio D=0,13 y p=0,240. La ventana con presupuestos menores dio D=0,78 y p=0,001, lo que activó la alerta. Este experimento verifica el detector con datos simulados.
+Para reproducir los experimentos de cobertura y drift, ejecutá `python -m benchmark.coverage_drift`. [Código del experimento](benchmark/coverage_drift.py)
 
 ## Evaluación y optimización del prompt
 
@@ -161,7 +161,7 @@ python -m benchmark.validate_chat
 python -m benchmark.optimize --salida prompts/selected.json
 ```
 
-El primer comando crea un `LLMTestCase` por turno y aplica tres métricaslase 4 · *. Pa nativas personalizadas de **DeepEval**, con umbral 1. La variante Python ejecuta las mismas funciones. La rúbrica es determinista y usa el catálogo como oráculo independiente. Los últimos dos comandos usan Ollama con Qwen. La salida del benchmark es distinta de cero si falla un caso. [Integración DeepEval](benchmark/deep_eval.py) · [Documentación de métricas personalizadas](https://deepeval.com/docs/metrics-custom)
+El primer comando crea un `LLMTestCase` por turno y aplica tres métricas personalizadas de **DeepEval**, con umbral 1. La variante Python ejecuta las mismas funciones. La rúbrica es determinista y usa el catálogo como oráculo independiente. Los últimos dos comandos usan Ollama con Qwen. La salida del benchmark es distinta de cero si falla un caso. [Integración DeepEval](benchmark/deep_eval.py) · [Documentación de métricas personalizadas](https://deepeval.com/docs/metrics-custom)
 
 | Dimensión | Qué se valida |
 |---|---|
